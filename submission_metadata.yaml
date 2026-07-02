@@ -1,0 +1,77 @@
+# Redrob Hackathon — Submission Metadata
+# Fill in the team-identity fields before you submit on the portal.
+
+# ============================================================================
+# Team identity   (>>> EDIT THESE <<<)
+# ============================================================================
+team_name: "chungus"
+
+primary_contact:
+  name: "Ayush Anand"
+  email: "ayushanand16333@gmail.com"
+  phone: "+91-8580334179"
+
+team_members:
+  - name: "Ayush Anand"
+    email: "ayushanand16333@gmail.com"
+    role: "Team Lead"
+
+# ============================================================================
+# Code and reproducibility
+# ============================================================================
+github_repo: "https://github.com/anandd2006/candidate_picker"
+sandbox_link: "https://huggingface.co/spaces/ayushanand16333_3190/redrob-ranker"
+
+reproduce_command: "python rank.py --candidates ./candidates.jsonl --out ./submission.csv"
+
+# ============================================================================
+# Compute environment
+# ============================================================================
+compute:
+  platform: "Local laptop (CPU)"
+  cpu_cores: 8
+  ram_gb: 16
+  python_version: "3.11"
+  os: "Windows 11 / macOS / Linux"
+  uses_gpu_for_inference: false          # pure-Python + TF-IDF, no GPU
+  has_network_during_ranking: false      # zero network calls during ranking
+  pre_computation_required: false        # nothing precomputed; runs from raw jsonl
+  pre_computation_time_minutes: 0
+
+# ============================================================================
+# AI tools declaration (transparency only — declared use is not penalized)
+# ============================================================================
+ai_tools_used:
+  - "Claude"
+
+ai_usage_summary: |
+  Used Claude (Claude Code) for architecture discussion, code review, and
+  drafting. All ranking logic is deterministic and runs locally. No candidate
+  data was sent to any LLM or external service at any point — ranking is fully
+  offline.
+
+# ============================================================================
+# Approach summary
+# ============================================================================
+methodology_summary: |
+  Fully offline, dependency-free (standard-library-only) ranker with explicit,
+  auditable reasoning. Six scoring components — trust-weighted skill coverage,
+  recency-weighted title/career fit, TF-IDF semantic fit of the whole profile
+  against the JD, experience fit, seniority fit, and behavioral Redrob signals —
+  combined into a transparent weighted score, then multiplied by a honeypot
+  trust factor. Title/career fit is the decisive signal against keyword-stuffer
+  traps; a per-skill trust weight (endorsements x duration x platform assessment)
+  neutralizes lazy stuffing, and a multiplicative penalty demotes profiles whose
+  claimed AI skills contradict an unrelated career. Runs in seconds on CPU for
+  thousands of candidates and emits a validator-conformant top-100 CSV plus a
+  full JSON audit trail.
+
+# ============================================================================
+# Declarations
+# ============================================================================
+declarations:
+  read_submission_spec: true
+  code_is_original_work: true
+  no_collusion: true
+  honeypot_check_done: true          # honeypot defense is a first-class feature
+  reproduction_tested: true

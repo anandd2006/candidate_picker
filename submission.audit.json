@@ -1,0 +1,3222 @@
+{
+  "meta": {
+    "total_scored": 100000,
+    "written_rows": 100,
+    "top_n": 100,
+    "output_csv": "submission.csv",
+    "output_xlsx": "submission.xlsx"
+  },
+  "ranking": [
+    {
+      "rank": 1,
+      "candidate_id": "CAND_0086022",
+      "score": 0.7769,
+      "trust": 1.0,
+      "subscores": {
+        "title_career": 1.0,
+        "skills": 0.9264,
+        "semantic": 0.0365,
+        "experience": 1.0,
+        "seniority": 1.0,
+        "behavioral": 0.7335
+      },
+      "matched_core_skills": [
+        "deep learning",
+        "langchain",
+        "llm",
+        "nlp",
+        "pytorch",
+        "tensorflow",
+        "transformers"
+      ],
+      "matched_support_skills": [
+        "etl",
+        "kubeflow",
+        "mlflow",
+        "vector database"
+      ],
+      "flags": [],
+      "profile": {
+        "current_title": "Senior Applied Scientist",
+        "years_of_experience": 5.3,
+        "headline": "Senior Applied Scientist | LLMs, RAG, Vector Search | ex-Top Tech"
+      },
+      "reasoning": "Senior Applied Scientist, 5.3 yrs; core skills pytorch/transformers/langchain (avg 21 endorsements); strong ML career fit; recruiter response 0.55."
+    },
+    {
+      "rank": 2,
+      "candidate_id": "CAND_0088025",
+      "score": 0.7709,
+      "trust": 1.0,
+      "subscores": {
+        "title_career": 1.0,
+        "skills": 0.851,
+        "semantic": 0.0316,
+        "experience": 1.0,
+        "seniority": 1.0,
+        "behavioral": 0.8416
+      },
+      "matched_core_skills": [
+        "deep learning",
+        "llm",
+        "mlops",
+        "nlp",
+        "python",
+        "rag",
+        "tensorflow",
+        "transformers"
+      ],
+      "matched_support_skills": [
+        "vector database"
+      ],
+      "flags": [],
+      "profile": {
+        "current_title": "Staff Machine Learning Engineer",
+        "years_of_experience": 8.6,
+        "headline": "Staff Machine Learning Engineer | Building AI-native search & ranking systems"
+      },
+      "reasoning": "Staff Machine Learning Engineer, 8.6 yrs; core skills llm/rag/python (avg 30 endorsements); strong ML career fit; recruiter response 0.83."
+    },
+    {
+      "rank": 3,
+      "candidate_id": "CAND_0016163",
+      "score": 0.7644,
+      "trust": 1.0,
+      "subscores": {
+        "title_career": 1.0,
+        "skills": 0.8261,
+        "semantic": 0.0401,
+        "experience": 1.0,
+        "seniority": 1.0,
+        "behavioral": 0.8246
+      },
+      "matched_core_skills": [
+        "computer vision",
+        "deep learning",
+        "machine learning",
+        "reinforcement learning",
+        "tensorflow",
+        "transformers"
+      ],
+      "matched_support_skills": [
+        "vector database"
+      ],
+      "flags": [],
+      "profile": {
+        "current_title": "Applied ML Engineer",
+        "years_of_experience": 6.7,
+        "headline": "Applied ML Engineer | Applied ML | Building intelligent products"
+      },
+      "reasoning": "Applied ML Engineer, 6.7 yrs; core skills tensorflow/machine learning/reinforcement learning (avg 26 endorsements); strong ML career fit; recruiter response 0.72."
+    },
+    {
+      "rank": 4,
+      "candidate_id": "CAND_0005260",
+      "score": 0.7566,
+      "trust": 1.0,
+      "subscores": {
+        "title_career": 1.0,
+        "skills": 0.8538,
+        "semantic": 0.028,
+        "experience": 1.0,
+        "seniority": 1.0,
+        "behavioral": 0.7224
+      },
+      "matched_core_skills": [
+        "deep learning",
+        "mlops",
+        "nlp",
+        "python",
+        "rag",
+        "transformers"
+      ],
+      "matched_support_skills": [
+        "kubeflow",
+        "mlflow"
+      ],
+      "flags": [],
+      "profile": {
+        "current_title": "Senior NLP Engineer",
+        "years_of_experience": 5.2,
+        "headline": "Senior NLP Engineer | LLMs, RAG, Vector Search | ex-Top Tech"
+      },
+      "reasoning": "Senior NLP Engineer, 5.2 yrs; core skills deep learning/python/nlp (avg 29 endorsements); strong ML career fit; recruiter response 0.86."
+    },
+    {
+      "rank": 5,
+      "candidate_id": "CAND_0060072",
+      "score": 0.7553,
+      "trust": 1.0,
+      "subscores": {
+        "title_career": 1.0,
+        "skills": 0.9218,
+        "semantic": 0.0373,
+        "experience": 1.0,
+        "seniority": 1.0,
+        "behavioral": 0.561
+      },
+      "matched_core_skills": [
+        "deep learning",
+        "llm",
+        "machine learning",
+        "pytorch",
+        "rag",
+        "reinforcement learning",
+        "transformers"
+      ],
+      "matched_support_skills": [
+        "feature engineering",
+        "kubeflow",
+        "vector database"
+      ],
+      "flags": [],
+      "profile": {
+        "current_title": "Staff Machine Learning Engineer",
+        "years_of_experience": 5.7,
+        "headline": "Staff Machine Learning Engineer | LLMs, RAG, Vector Search | ex-Top Tech"
+      },
+      "reasoning": "Staff Machine Learning Engineer, 5.7 yrs; core skills transformers/machine learning/rag (avg 25 endorsements); strong ML career fit; recruiter response 0.10."
+    },
+    {
+      "rank": 6,
+      "candidate_id": "CAND_0080766",
+      "score": 0.7551,
+      "trust": 1.0,
+      "subscores": {
+        "title_career": 1.0,
+        "skills": 0.8755,
+        "semantic": 0.0265,
+        "experience": 1.0,
+        "seniority": 1.0,
+        "behavioral": 0.6683
+      },
+      "matched_core_skills": [
+        "computer vision",
+        "deep learning",
+        "mlops",
+        "nlp",
+        "python",
+        "tensorflow"
+      ],
+      "matched_support_skills": [
+        "mlflow",
+        "vector database"
+      ],
+      "flags": [],
+      "profile": {
+        "current_title": "Staff Machine Learning Engineer",
+        "years_of_experience": 8.8,
+        "headline": "Senior Engineer | Search & Discovery Infrastructure"
+      },
+      "reasoning": "Staff Machine Learning Engineer, 8.8 yrs; core skills deep learning/python/computer vision (avg 30 endorsements); strong ML career fit; recruiter response 0.66."
+    },
+    {
+      "rank": 7,
+      "candidate_id": "CAND_0013613",
+      "score": 0.7497,
+      "trust": 1.0,
+      "subscores": {
+        "title_career": 0.9801,
+        "skills": 0.8539,
+        "semantic": 0.0317,
+        "experience": 1.0,
+        "seniority": 1.0,
+        "behavioral": 0.7085
+      },
+      "matched_core_skills": [
+        "computer vision",
+        "llm",
+        "machine learning",
+        "scikit-learn",
+        "tensorflow",
+        "transformers"
+      ],
+      "matched_support_skills": [
+        "cloud",
+        "mlflow"
+      ],
+      "flags": [],
+      "profile": {
+        "current_title": "Machine Learning Engineer",
+        "years_of_experience": 4.7,
+        "headline": "Machine Learning Engineer | ML, NLP, Recommendation Systems"
+      },
+      "reasoning": "Machine Learning Engineer, 4.7 yrs; core skills transformers/scikit-learn/llm (avg 42 endorsements); strong ML career fit; recruiter response 0.73."
+    },
+    {
+      "rank": 8,
+      "candidate_id": "CAND_0064904",
+      "score": 0.7457,
+      "trust": 1.0,
+      "subscores": {
+        "title_career": 1.0,
+        "skills": 0.7986,
+        "semantic": 0.0391,
+        "experience": 1.0,
+        "seniority": 1.0,
+        "behavioral": 0.7253
+      },
+      "matched_core_skills": [
+        "computer vision",
+        "llm",
+        "mlops",
+        "python",
+        "tensorflow",
+        "transformers"
+      ],
+      "matched_support_skills": [],
+      "flags": [],
+      "profile": {
+        "current_title": "AI Engineer",
+        "years_of_experience": 4.9,
+        "headline": "AI Engineer | ML, NLP, Recommendation Systems"
+      },
+      "reasoning": "AI Engineer, 4.9 yrs; core skills llm/python/tensorflow (avg 35 endorsements); strong ML career fit; recruiter response 0.78."
+    },
+    {
+      "rank": 9,
+      "candidate_id": "CAND_0032807",
+      "score": 0.7454,
+      "trust": 1.0,
+      "subscores": {
+        "title_career": 1.0,
+        "skills": 0.8311,
+        "semantic": 0.0367,
+        "experience": 1.0,
+        "seniority": 1.0,
+        "behavioral": 0.6614
+      },
+      "matched_core_skills": [
+        "deep learning",
+        "langchain",
+        "llm",
+        "python",
+        "scikit-learn",
+        "transformers"
+      ],
+      "matched_support_skills": [
+        "vector database"
+      ],
+      "flags": [],
+      "profile": {
+        "current_title": "Machine Learning Engineer",
+        "years_of_experience": 4.2,
+        "headline": "Machine Learning Engineer | Applied ML | Building intelligent products"
+      },
+      "reasoning": "Machine Learning Engineer, 4.2 yrs; core skills llm/deep learning/langchain (avg 20 endorsements); strong ML career fit; recruiter response 0.51."
+    },
+    {
+      "rank": 10,
+      "candidate_id": "CAND_0050876",
+      "score": 0.7444,
+      "trust": 1.0,
+      "subscores": {
+        "title_career": 0.9148,
+        "skills": 0.8734,
+        "semantic": 0.0342,
+        "experience": 1.0,
+        "seniority": 1.0,
+        "behavioral": 0.7849
+      },
+      "matched_core_skills": [
+        "machine learning",
+        "mlops",
+        "python",
+        "pytorch",
+        "scikit-learn",
+        "transformers"
+      ],
+      "matched_support_skills": [
+        "kubeflow",
+        "sql",
+        "vector database",
+        "weights & biases"
+      ],
+      "flags": [],
+      "profile": {
+        "current_title": "Applied ML Engineer",
+        "years_of_experience": 6.0,
+        "headline": "Applied ML Engineer | ML, NLP, Recommendation Systems"
+      },
+      "reasoning": "Applied ML Engineer, 6.0 yrs; core skills transformers/machine learning/pytorch (avg 24 endorsements); strong ML career fit; recruiter response 0.67."
+    },
+    {
+      "rank": 11,
+      "candidate_id": "CAND_0050454",
+      "score": 0.7412,
+      "trust": 1.0,
+      "subscores": {
+        "title_career": 1.0,
+        "skills": 0.8224,
+        "semantic": 0.0287,
+        "experience": 1.0,
+        "seniority": 1.0,
+        "behavioral": 0.6553
+      },
+      "matched_core_skills": [
+        "langchain",
+        "llm",
+        "nlp",
+        "pytorch",
+        "scikit-learn"
+      ],
+      "matched_support_skills": [
+        "feature engineering",
+        "kubeflow",
+        "vector database",
+        "weights & biases"
+      ],
+      "flags": [],
+      "profile": {
+        "current_title": "AI Engineer",
+        "years_of_experience": 6.8,
+        "headline": "AI Engineer | Applied ML | Building intelligent products"
+      },
+      "reasoning": "AI Engineer, 6.8 yrs; core skills llm/scikit-learn/nlp (avg 31 endorsements); strong ML career fit; recruiter response 0.77."
+    },
+    {
+      "rank": 12,
+      "candidate_id": "CAND_0033861",
+      "score": 0.7396,
+      "trust": 1.0,
+      "subscores": {
+        "title_career": 1.0,
+        "skills": 0.8694,
+        "semantic": 0.0303,
+        "experience": 1.0,
+        "seniority": 1.0,
+        "behavioral": 0.5456
+      },
+      "matched_core_skills": [
+        "llm",
+        "machine learning",
+        "reinforcement learning",
+        "scikit-learn",
+        "tensorflow",
+        "transformers"
+      ],
+      "matched_support_skills": [
+        "kubeflow",
+        "vector database"
+      ],
+      "flags": [],
+      "profile": {
+        "current_title": "Senior NLP Engineer",
+        "years_of_experience": 8.0,
+        "headline": "Senior NLP Engineer | Building AI-native search & ranking systems"
+      },
+      "reasoning": "Senior NLP Engineer, 8.0 yrs; core skills llm/scikit-learn/machine learning (avg 34 endorsements); strong ML career fit; recruiter response 0.16."
+    },
+    {
+      "rank": 13,
+      "candidate_id": "CAND_0046525",
+      "score": 0.7394,
+      "trust": 1.0,
+      "subscores": {
+        "title_career": 1.0,
+        "skills": 0.7821,
+        "semantic": 0.0292,
+        "experience": 1.0,
+        "seniority": 1.0,
+        "behavioral": 0.7209
+      },
+      "matched_core_skills": [
+        "langchain",
+        "llm",
+        "machine learning",
+        "nlp",
+        "tensorflow",
+        "transformers"
+      ],
+      "matched_support_skills": [
+        "weights & biases"
+      ],
+      "flags": [],
+      "profile": {
+        "current_title": "Senior Machine Learning Engineer",
+        "years_of_experience": 6.1,
+        "headline": "Senior Machine Learning Engineer | Building AI-native search & ranking systems"
+      },
+      "reasoning": "Senior Machine Learning Engineer, 6.1 yrs; core skills transformers/machine learning/langchain (avg 11 endorsements); strong ML career fit; recruiter response 0.88."
+    },
+    {
+      "rank": 14,
+      "candidate_id": "CAND_0037566",
+      "score": 0.739,
+      "trust": 1.0,
+      "subscores": {
+        "title_career": 1.0,
+        "skills": 0.7602,
+        "semantic": 0.0259,
+        "experience": 1.0,
+        "seniority": 1.0,
+        "behavioral": 0.7656
+      },
+      "matched_core_skills": [
+        "langchain",
+        "llm",
+        "nlp",
+        "reinforcement learning",
+        "tensorflow"
+      ],
+      "matched_support_skills": [
+        "feature engineering",
+        "mlflow",
+        "vector database"
+      ],
+      "flags": [],
+      "profile": {
+        "current_title": "Machine Learning Engineer",
+        "years_of_experience": 6.9,
+        "headline": "Machine Learning Engineer | Search, Ranking & Retrieval"
+      },
+      "reasoning": "Machine Learning Engineer, 6.9 yrs; core skills tensorflow/llm/langchain (avg 33 endorsements); strong ML career fit; recruiter response 0.50."
+    },
+    {
+      "rank": 15,
+      "candidate_id": "CAND_0003791",
+      "score": 0.7298,
+      "trust": 1.0,
+      "subscores": {
+        "title_career": 0.9621,
+        "skills": 0.7503,
+        "semantic": 0.0569,
+        "experience": 1.0,
+        "seniority": 1.0,
+        "behavioral": 0.7568
+      },
+      "matched_core_skills": [
+        "computer vision",
+        "llm",
+        "mlops",
+        "python",
+        "pytorch",
+        "reinforcement learning",
+        "transformers"
+      ],
+      "matched_support_skills": [
+        "etl"
+      ],
+      "flags": [],
+      "profile": {
+        "current_title": "ML Engineer",
+        "years_of_experience": 6.6,
+        "headline": "ML Engineer | Building ML-powered solutions"
+      },
+      "reasoning": "ML Engineer, 6.6 yrs; core skills transformers/python/llm (avg 22 endorsements); strong ML career fit; recruiter response 0.66."
+    },
+    {
+      "rank": 16,
+      "candidate_id": "CAND_0045250",
+      "score": 0.7267,
+      "trust": 1.0,
+      "subscores": {
+        "title_career": 1.0,
+        "skills": 0.7678,
+        "semantic": 0.033,
+        "experience": 1.0,
+        "seniority": 1.0,
+        "behavioral": 0.6378
+      },
+      "matched_core_skills": [
+        "langchain",
+        "llm",
+        "nlp",
+        "tensorflow",
+        "transformers"
+      ],
+      "matched_support_skills": [
+        "mlflow",
+        "vector database"
+      ],
+      "flags": [],
+      "profile": {
+        "current_title": "Applied ML Engineer",
+        "years_of_experience": 6.6,
+        "headline": "Applied ML Engineer | Search, Ranking & Retrieval"
+      },
+      "reasoning": "Applied ML Engineer, 6.6 yrs; core skills transformers/nlp/langchain (avg 33 endorsements); strong ML career fit; recruiter response 0.74."
+    },
+    {
+      "rank": 17,
+      "candidate_id": "CAND_0096142",
+      "score": 0.7261,
+      "trust": 1.0,
+      "subscores": {
+        "title_career": 1.0,
+        "skills": 0.6847,
+        "semantic": 0.0332,
+        "experience": 1.0,
+        "seniority": 1.0,
+        "behavioral": 0.7981
+      },
+      "matched_core_skills": [
+        "nlp",
+        "python",
+        "rag",
+        "transformers"
+      ],
+      "matched_support_skills": [
+        "kubeflow",
+        "vector database",
+        "weights & biases"
+      ],
+      "flags": [],
+      "profile": {
+        "current_title": "Applied ML Engineer",
+        "years_of_experience": 5.0,
+        "headline": "Applied ML Engineer | Search, Ranking & Retrieval"
+      },
+      "reasoning": "Applied ML Engineer, 5.0 yrs; core skills python/nlp/transformers (avg 36 endorsements); strong ML career fit; recruiter response 0.84."
+    },
+    {
+      "rank": 18,
+      "candidate_id": "CAND_0078002",
+      "score": 0.724,
+      "trust": 1.0,
+      "subscores": {
+        "title_career": 0.9821,
+        "skills": 0.7221,
+        "semantic": 0.0356,
+        "experience": 1.0,
+        "seniority": 1.0,
+        "behavioral": 0.7471
+      },
+      "matched_core_skills": [
+        "deep learning",
+        "langchain",
+        "nlp",
+        "scikit-learn",
+        "tensorflow",
+        "transformers"
+      ],
+      "matched_support_skills": [],
+      "flags": [],
+      "profile": {
+        "current_title": "Machine Learning Engineer",
+        "years_of_experience": 6.3,
+        "headline": "Machine Learning Engineer | Search, Ranking & Retrieval"
+      },
+      "reasoning": "Machine Learning Engineer, 6.3 yrs; core skills nlp/transformers/scikit-learn (avg 18 endorsements); strong ML career fit; recruiter response 0.86."
+    },
+    {
+      "rank": 19,
+      "candidate_id": "CAND_0091254",
+      "score": 0.7231,
+      "trust": 1.0,
+      "subscores": {
+        "title_career": 0.9,
+        "skills": 0.8554,
+        "semantic": 0.0573,
+        "experience": 1.0,
+        "seniority": 1.0,
+        "behavioral": 0.6461
+      },
+      "matched_core_skills": [
+        "computer vision",
+        "machine learning",
+        "mlops",
+        "nlp",
+        "python",
+        "pytorch",
+        "reinforcement learning",
+        "scikit-learn"
+      ],
+      "matched_support_skills": [
+        "cloud",
+        "feature engineering"
+      ],
+      "flags": [],
+      "profile": {
+        "current_title": "AI Research Engineer",
+        "years_of_experience": 5.2,
+        "headline": "AI Research Engineer | 5.2 yrs in analytics & ML"
+      },
+      "reasoning": "AI Research Engineer, 5.2 yrs; core skills python/computer vision/scikit-learn (avg 16 endorsements); strong ML career fit; recruiter response 0.53."
+    },
+    {
+      "rank": 20,
+      "candidate_id": "CAND_0041611",
+      "score": 0.7223,
+      "trust": 1.0,
+      "subscores": {
+        "title_career": 1.0,
+        "skills": 0.8208,
+        "semantic": 0.0333,
+        "experience": 1.0,
+        "seniority": 1.0,
+        "behavioral": 0.4941
+      },
+      "matched_core_skills": [
+        "deep learning",
+        "langchain",
+        "llm",
+        "mlops",
+        "nlp",
+        "pytorch",
+        "transformers"
+      ],
+      "matched_support_skills": [
+        "weights & biases"
+      ],
+      "flags": [],
+      "profile": {
+        "current_title": "Staff Machine Learning Engineer",
+        "years_of_experience": 6.4,
+        "headline": "Staff Machine Learning Engineer | Building AI-native search & ranking systems"
+      },
+      "reasoning": "Staff Machine Learning Engineer, 6.4 yrs; core skills pytorch/langchain/deep learning (avg 22 endorsements); strong ML career fit; recruiter response 0.07."
+    },
+    {
+      "rank": 21,
+      "candidate_id": "CAND_0021729",
+      "score": 0.7215,
+      "trust": 1.0,
+      "subscores": {
+        "title_career": 1.0,
+        "skills": 0.8858,
+        "semantic": 0.0497,
+        "experience": 0.825,
+        "seniority": 0.6,
+        "behavioral": 0.6791
+      },
+      "matched_core_skills": [
+        "llm",
+        "machine learning",
+        "nlp",
+        "pytorch",
+        "scikit-learn",
+        "tensorflow",
+        "transformers"
+      ],
+      "matched_support_skills": [
+        "cloud",
+        "kubeflow",
+        "vector database"
+      ],
+      "flags": [],
+      "profile": {
+        "current_title": "Junior ML Engineer",
+        "years_of_experience": 3.5,
+        "headline": "Junior ML Engineer | 3.5 yrs in analytics & ML"
+      },
+      "reasoning": "Junior ML Engineer, 3.5 yrs; core skills machine learning/pytorch/scikit-learn (avg 24 endorsements); strong ML career fit; recruiter response 0.31."
+    },
+    {
+      "rank": 22,
+      "candidate_id": "CAND_0077956",
+      "score": 0.7209,
+      "trust": 1.0,
+      "subscores": {
+        "title_career": 1.0,
+        "skills": 0.6757,
+        "semantic": 0.0563,
+        "experience": 1.0,
+        "seniority": 1.0,
+        "behavioral": 0.7387
+      },
+      "matched_core_skills": [
+        "computer vision",
+        "deep learning",
+        "llm",
+        "tensorflow",
+        "transformers"
+      ],
+      "matched_support_skills": [
+        "cloud",
+        "feature engineering",
+        "mlflow",
+        "sql",
+        "vector database",
+        "weights & biases"
+      ],
+      "flags": [],
+      "profile": {
+        "current_title": "Computer Vision Engineer",
+        "years_of_experience": 6.4,
+        "headline": "Computer Vision Engineer | 6.4 yrs in analytics & ML"
+      },
+      "reasoning": "Computer Vision Engineer, 6.4 yrs; core skills tensorflow/transformers/deep learning (avg 27 endorsements); strong ML career fit; recruiter response 0.88."
+    },
+    {
+      "rank": 23,
+      "candidate_id": "CAND_0029367",
+      "score": 0.7201,
+      "trust": 1.0,
+      "subscores": {
+        "title_career": 0.8779,
+        "skills": 0.8911,
+        "semantic": 0.026,
+        "experience": 1.0,
+        "seniority": 1.0,
+        "behavioral": 0.6517
+      },
+      "matched_core_skills": [
+        "langchain",
+        "nlp",
+        "pytorch",
+        "rag",
+        "tensorflow",
+        "transformers"
+      ],
+      "matched_support_skills": [
+        "mlflow",
+        "vector database"
+      ],
+      "flags": [],
+      "profile": {
+        "current_title": "Senior Data Scientist",
+        "years_of_experience": 5.7,
+        "headline": "Senior Data Scientist | Applied ML | Building intelligent products"
+      },
+      "reasoning": "Senior Data Scientist, 5.7 yrs; core skills transformers/rag/langchain (avg 29 endorsements); strong ML career fit; recruiter response 0.77."
+    },
+    {
+      "rank": 24,
+      "candidate_id": "CAND_0032515",
+      "score": 0.7199,
+      "trust": 1.0,
+      "subscores": {
+        "title_career": 0.9148,
+        "skills": 0.8394,
+        "semantic": 0.0423,
+        "experience": 1.0,
+        "seniority": 1.0,
+        "behavioral": 0.6361
+      },
+      "matched_core_skills": [
+        "deep learning",
+        "llm",
+        "machine learning",
+        "nlp",
+        "pytorch"
+      ],
+      "matched_support_skills": [
+        "etl",
+        "mlflow",
+        "vector database"
+      ],
+      "flags": [],
+      "profile": {
+        "current_title": "Machine Learning Engineer",
+        "years_of_experience": 5.1,
+        "headline": "Machine Learning Engineer | Applied ML | Building intelligent products"
+      },
+      "reasoning": "Machine Learning Engineer, 5.1 yrs; core skills nlp/pytorch/deep learning (avg 28 endorsements); strong ML career fit; recruiter response 0.54."
+    },
+    {
+      "rank": 25,
+      "candidate_id": "CAND_0006870",
+      "score": 0.7197,
+      "trust": 1.0,
+      "subscores": {
+        "title_career": 1.0,
+        "skills": 0.7948,
+        "semantic": 0.0568,
+        "experience": 0.965,
+        "seniority": 1.0,
+        "behavioral": 0.5183
+      },
+      "matched_core_skills": [
+        "computer vision",
+        "deep learning",
+        "langchain",
+        "llm",
+        "mlops",
+        "nlp"
+      ],
+      "matched_support_skills": [
+        "vector database",
+        "weights & biases"
+      ],
+      "flags": [],
+      "profile": {
+        "current_title": "ML Engineer",
+        "years_of_experience": 3.9,
+        "headline": "ML Engineer | 3.9 yrs in analytics & ML"
+      },
+      "reasoning": "ML Engineer, 3.9 yrs; core skills computer vision/nlp/llm (avg 28 endorsements); strong ML career fit; recruiter response 0.33."
+    },
+    {
+      "rank": 26,
+      "candidate_id": "CAND_0044222",
+      "score": 0.7197,
+      "trust": 1.0,
+      "subscores": {
+        "title_career": 1.0,
+        "skills": 0.7391,
+        "semantic": 0.038,
+        "experience": 1.0,
+        "seniority": 1.0,
+        "behavioral": 0.6292
+      },
+      "matched_core_skills": [
+        "deep learning",
+        "langchain",
+        "llm",
+        "nlp",
+        "transformers"
+      ],
+      "matched_support_skills": [
+        "feature engineering"
+      ],
+      "flags": [],
+      "profile": {
+        "current_title": "AI Engineer",
+        "years_of_experience": 7.7,
+        "headline": "AI Engineer | ML, NLP, Recommendation Systems"
+      },
+      "reasoning": "AI Engineer, 7.7 yrs; core skills deep learning/transformers/nlp (avg 29 endorsements); strong ML career fit; recruiter response 0.60."
+    },
+    {
+      "rank": 27,
+      "candidate_id": "CAND_0005538",
+      "score": 0.7164,
+      "trust": 1.0,
+      "subscores": {
+        "title_career": 1.0,
+        "skills": 0.6425,
+        "semantic": 0.0256,
+        "experience": 1.0,
+        "seniority": 1.0,
+        "behavioral": 0.813
+      },
+      "matched_core_skills": [
+        "deep learning",
+        "nlp",
+        "python",
+        "pytorch"
+      ],
+      "matched_support_skills": [
+        "feature engineering"
+      ],
+      "flags": [],
+      "profile": {
+        "current_title": "Senior AI Engineer",
+        "years_of_experience": 5.9,
+        "headline": "Senior Engineer | 5.9+ yrs in production systems"
+      },
+      "reasoning": "Senior AI Engineer, 5.9 yrs; core skills deep learning/pytorch/nlp (avg 25 endorsements); strong ML career fit; recruiter response 0.81."
+    },
+    {
+      "rank": 28,
+      "candidate_id": "CAND_0077337",
+      "score": 0.7163,
+      "trust": 1.0,
+      "subscores": {
+        "title_career": 1.0,
+        "skills": 0.6603,
+        "semantic": 0.0297,
+        "experience": 1.0,
+        "seniority": 1.0,
+        "behavioral": 0.771
+      },
+      "matched_core_skills": [
+        "llm",
+        "python",
+        "rag",
+        "transformers"
+      ],
+      "matched_support_skills": [
+        "feature engineering",
+        "vector database"
+      ],
+      "flags": [],
+      "profile": {
+        "current_title": "Staff Machine Learning Engineer",
+        "years_of_experience": 7.0,
+        "headline": "Staff Machine Learning Engineer | Building AI-native search & ranking systems"
+      },
+      "reasoning": "Staff Machine Learning Engineer, 7.0 yrs; core skills llm/rag/transformers (avg 42 endorsements); strong ML career fit; recruiter response 0.95."
+    },
+    {
+      "rank": 29,
+      "candidate_id": "CAND_0040887",
+      "score": 0.716,
+      "trust": 1.0,
+      "subscores": {
+        "title_career": 1.0,
+        "skills": 0.6638,
+        "semantic": 0.035,
+        "experience": 1.0,
+        "seniority": 1.0,
+        "behavioral": 0.7531
+      },
+      "matched_core_skills": [
+        "computer vision",
+        "deep learning",
+        "langchain",
+        "python",
+        "reinforcement learning"
+      ],
+      "matched_support_skills": [
+        "mlflow",
+        "vector database"
+      ],
+      "flags": [],
+      "profile": {
+        "current_title": "Machine Learning Engineer",
+        "years_of_experience": 4.7,
+        "headline": "Machine Learning Engineer | Search, Ranking & Retrieval"
+      },
+      "reasoning": "Machine Learning Engineer, 4.7 yrs; core skills langchain/python/deep learning (avg 22 endorsements); strong ML career fit; recruiter response 0.84."
+    },
+    {
+      "rank": 30,
+      "candidate_id": "CAND_0091745",
+      "score": 0.7141,
+      "trust": 1.0,
+      "subscores": {
+        "title_career": 1.0,
+        "skills": 0.8176,
+        "semantic": 0.0594,
+        "experience": 1.0,
+        "seniority": 0.6,
+        "behavioral": 0.5935
+      },
+      "matched_core_skills": [
+        "deep learning",
+        "llm",
+        "machine learning",
+        "pytorch",
+        "reinforcement learning",
+        "transformers"
+      ],
+      "matched_support_skills": [
+        "data pipelines",
+        "mlflow",
+        "weights & biases"
+      ],
+      "flags": [],
+      "profile": {
+        "current_title": "Junior ML Engineer",
+        "years_of_experience": 5.9,
+        "headline": "Junior ML Engineer | Building ML-powered solutions"
+      },
+      "reasoning": "Junior ML Engineer, 5.9 yrs; core skills transformers/pytorch/llm (avg 19 endorsements); strong ML career fit; recruiter response 0.53."
+    },
+    {
+      "rank": 31,
+      "candidate_id": "CAND_0076163",
+      "score": 0.7115,
+      "trust": 1.0,
+      "subscores": {
+        "title_career": 1.0,
+        "skills": 0.6273,
+        "semantic": 0.0355,
+        "experience": 1.0,
+        "seniority": 1.0,
+        "behavioral": 0.7881
+      },
+      "matched_core_skills": [
+        "langchain",
+        "mlops",
+        "python",
+        "pytorch",
+        "reinforcement learning",
+        "transformers"
+      ],
+      "matched_support_skills": [],
+      "flags": [],
+      "profile": {
+        "current_title": "NLP Engineer",
+        "years_of_experience": 6.9,
+        "headline": "NLP Engineer | Applied ML | Building intelligent products"
+      },
+      "reasoning": "NLP Engineer, 6.9 yrs; core skills pytorch/transformers/python (avg 25 endorsements); strong ML career fit; recruiter response 0.84."
+    },
+    {
+      "rank": 32,
+      "candidate_id": "CAND_0094759",
+      "score": 0.7115,
+      "trust": 1.0,
+      "subscores": {
+        "title_career": 1.0,
+        "skills": 0.7242,
+        "semantic": 0.0255,
+        "experience": 1.0,
+        "seniority": 1.0,
+        "behavioral": 0.6096
+      },
+      "matched_core_skills": [
+        "llm",
+        "mlops",
+        "nlp",
+        "scikit-learn",
+        "transformers"
+      ],
+      "matched_support_skills": [
+        "vector database",
+        "weights & biases"
+      ],
+      "flags": [],
+      "profile": {
+        "current_title": "Lead AI Engineer",
+        "years_of_experience": 8.6,
+        "headline": "Lead AI Engineer | Production ML at scale | 8.6+ yrs"
+      },
+      "reasoning": "Lead AI Engineer, 8.6 yrs; core skills transformers/nlp/mlops (avg 24 endorsements); strong ML career fit; recruiter response 0.11."
+    },
+    {
+      "rank": 33,
+      "candidate_id": "CAND_0002025",
+      "score": 0.7086,
+      "trust": 0.92,
+      "subscores": {
+        "title_career": 1.0,
+        "skills": 0.8918,
+        "semantic": 0.0334,
+        "experience": 1.0,
+        "seniority": 1.0,
+        "behavioral": 0.7516
+      },
+      "matched_core_skills": [
+        "deep learning",
+        "langchain",
+        "llm",
+        "nlp",
+        "python",
+        "scikit-learn",
+        "tensorflow",
+        "transformers"
+      ],
+      "matched_support_skills": [
+        "vector database",
+        "weights & biases"
+      ],
+      "flags": [
+        "no_assessment_backing"
+      ],
+      "profile": {
+        "current_title": "Senior AI Engineer",
+        "years_of_experience": 5.9,
+        "headline": "Senior AI Engineer | Building AI-native search & ranking systems"
+      },
+      "reasoning": "Senior AI Engineer, 5.9 yrs; core skills tensorflow/nlp/deep learning (avg 34 endorsements); strong ML career fit; recruiter response 0.80; flags: no_assessment_backing."
+    },
+    {
+      "rank": 34,
+      "candidate_id": "CAND_0030031",
+      "score": 0.7037,
+      "trust": 1.0,
+      "subscores": {
+        "title_career": 0.8949,
+        "skills": 0.8029,
+        "semantic": 0.029,
+        "experience": 1.0,
+        "seniority": 1.0,
+        "behavioral": 0.6443
+      },
+      "matched_core_skills": [
+        "nlp",
+        "python",
+        "pytorch",
+        "rag",
+        "scikit-learn",
+        "transformers"
+      ],
+      "matched_support_skills": [
+        "vector database"
+      ],
+      "flags": [],
+      "profile": {
+        "current_title": "AI Engineer",
+        "years_of_experience": 5.7,
+        "headline": "AI Engineer | ML, NLP, Recommendation Systems"
+      },
+      "reasoning": "AI Engineer, 5.7 yrs; core skills rag/scikit-learn/transformers (avg 26 endorsements); strong ML career fit; recruiter response 0.94."
+    },
+    {
+      "rank": 35,
+      "candidate_id": "CAND_0089381",
+      "score": 0.7036,
+      "trust": 1.0,
+      "subscores": {
+        "title_career": 1.0,
+        "skills": 0.6173,
+        "semantic": 0.0547,
+        "experience": 1.0,
+        "seniority": 1.0,
+        "behavioral": 0.7135
+      },
+      "matched_core_skills": [
+        "computer vision",
+        "machine learning",
+        "python",
+        "pytorch",
+        "transformers"
+      ],
+      "matched_support_skills": [
+        "data pipelines",
+        "feature engineering",
+        "vector database"
+      ],
+      "flags": [],
+      "profile": {
+        "current_title": "Computer Vision Engineer",
+        "years_of_experience": 6.0,
+        "headline": "Computer Vision Engineer | Building ML-powered solutions"
+      },
+      "reasoning": "Computer Vision Engineer, 6.0 yrs; core skills machine learning/pytorch/computer vision (avg 20 endorsements); strong ML career fit; recruiter response 0.81."
+    },
+    {
+      "rank": 36,
+      "candidate_id": "CAND_0092278",
+      "score": 0.7032,
+      "trust": 1.0,
+      "subscores": {
+        "title_career": 1.0,
+        "skills": 0.7598,
+        "semantic": 0.034,
+        "experience": 1.0,
+        "seniority": 1.0,
+        "behavioral": 0.4561
+      },
+      "matched_core_skills": [
+        "llm",
+        "machine learning",
+        "nlp",
+        "tensorflow",
+        "transformers"
+      ],
+      "matched_support_skills": [
+        "mlflow",
+        "vector database"
+      ],
+      "flags": [],
+      "profile": {
+        "current_title": "Senior NLP Engineer",
+        "years_of_experience": 6.8,
+        "headline": "Senior NLP Engineer | Building AI-native search & ranking systems"
+      },
+      "reasoning": "Senior NLP Engineer, 6.8 yrs; core skills nlp/machine learning/transformers (avg 24 endorsements); strong ML career fit; recruiter response 0.07."
+    },
+    {
+      "rank": 37,
+      "candidate_id": "CAND_0007411",
+      "score": 0.7022,
+      "trust": 1.0,
+      "subscores": {
+        "title_career": 1.0,
+        "skills": 0.6904,
+        "semantic": 0.0308,
+        "experience": 1.0,
+        "seniority": 1.0,
+        "behavioral": 0.5911
+      },
+      "matched_core_skills": [
+        "computer vision",
+        "deep learning",
+        "llm",
+        "pytorch",
+        "tensorflow"
+      ],
+      "matched_support_skills": [
+        "vector database"
+      ],
+      "flags": [],
+      "profile": {
+        "current_title": "Senior Machine Learning Engineer",
+        "years_of_experience": 8.0,
+        "headline": "Senior Machine Learning Engineer | Production ML at scale | 8.0+ yrs"
+      },
+      "reasoning": "Senior Machine Learning Engineer, 8.0 yrs; core skills tensorflow/computer vision/llm (avg 24 endorsements); strong ML career fit; recruiter response 0.12."
+    },
+    {
+      "rank": 38,
+      "candidate_id": "CAND_0074225",
+      "score": 0.7017,
+      "trust": 1.0,
+      "subscores": {
+        "title_career": 1.0,
+        "skills": 0.6214,
+        "semantic": 0.028,
+        "experience": 1.0,
+        "seniority": 1.0,
+        "behavioral": 0.7298
+      },
+      "matched_core_skills": [
+        "machine learning",
+        "python",
+        "scikit-learn",
+        "transformers"
+      ],
+      "matched_support_skills": [
+        "vector database"
+      ],
+      "flags": [],
+      "profile": {
+        "current_title": "Machine Learning Engineer",
+        "years_of_experience": 4.3,
+        "headline": "Machine Learning Engineer | ML, NLP, Recommendation Systems"
+      },
+      "reasoning": "Machine Learning Engineer, 4.3 yrs; core skills python/transformers/machine learning (avg 41 endorsements); strong ML career fit; recruiter response 0.91."
+    },
+    {
+      "rank": 39,
+      "candidate_id": "CAND_0011687",
+      "score": 0.7014,
+      "trust": 1.0,
+      "subscores": {
+        "title_career": 1.0,
+        "skills": 0.5911,
+        "semantic": 0.0258,
+        "experience": 1.0,
+        "seniority": 1.0,
+        "behavioral": 0.7908
+      },
+      "matched_core_skills": [
+        "langchain",
+        "mlops",
+        "pytorch",
+        "tensorflow"
+      ],
+      "matched_support_skills": [
+        "feature engineering",
+        "vector database"
+      ],
+      "flags": [],
+      "profile": {
+        "current_title": "Senior NLP Engineer",
+        "years_of_experience": 7.8,
+        "headline": "Senior NLP Engineer | Production ML at scale | 7.8+ yrs"
+      },
+      "reasoning": "Senior NLP Engineer, 7.8 yrs; core skills langchain/mlops/pytorch (avg 34 endorsements); strong ML career fit; recruiter response 0.89."
+    },
+    {
+      "rank": 40,
+      "candidate_id": "CAND_0069905",
+      "score": 0.7012,
+      "trust": 1.0,
+      "subscores": {
+        "title_career": 0.9148,
+        "skills": 0.7293,
+        "semantic": 0.0321,
+        "experience": 1.0,
+        "seniority": 1.0,
+        "behavioral": 0.7162
+      },
+      "matched_core_skills": [
+        "computer vision",
+        "langchain",
+        "mlops",
+        "python",
+        "tensorflow",
+        "transformers"
+      ],
+      "matched_support_skills": [],
+      "flags": [],
+      "profile": {
+        "current_title": "Applied ML Engineer",
+        "years_of_experience": 6.6,
+        "headline": "Applied ML Engineer | Search, Ranking & Retrieval"
+      },
+      "reasoning": "Applied ML Engineer, 6.6 yrs; core skills transformers/langchain/python (avg 37 endorsements); strong ML career fit; recruiter response 0.78."
+    },
+    {
+      "rank": 41,
+      "candidate_id": "CAND_0009691",
+      "score": 0.7003,
+      "trust": 1.0,
+      "subscores": {
+        "title_career": 1.0,
+        "skills": 0.6321,
+        "semantic": 0.0311,
+        "experience": 1.0,
+        "seniority": 1.0,
+        "behavioral": 0.6916
+      },
+      "matched_core_skills": [
+        "langchain",
+        "llm",
+        "reinforcement learning",
+        "scikit-learn",
+        "transformers"
+      ],
+      "matched_support_skills": [
+        "kubeflow",
+        "mlflow",
+        "vector database"
+      ],
+      "flags": [],
+      "profile": {
+        "current_title": "Applied ML Engineer",
+        "years_of_experience": 6.2,
+        "headline": "Applied ML Engineer | ML, NLP, Recommendation Systems"
+      },
+      "reasoning": "Applied ML Engineer, 6.2 yrs; core skills langchain/transformers/scikit-learn (avg 27 endorsements); strong ML career fit; recruiter response 0.64."
+    },
+    {
+      "rank": 42,
+      "candidate_id": "CAND_0038949",
+      "score": 0.7,
+      "trust": 1.0,
+      "subscores": {
+        "title_career": 1.0,
+        "skills": 0.6295,
+        "semantic": 0.0566,
+        "experience": 1.0,
+        "seniority": 1.0,
+        "behavioral": 0.6559
+      },
+      "matched_core_skills": [
+        "computer vision",
+        "nlp",
+        "reinforcement learning",
+        "scikit-learn",
+        "transformers"
+      ],
+      "matched_support_skills": [
+        "kubeflow",
+        "mlflow",
+        "sql",
+        "vector database"
+      ],
+      "flags": [],
+      "profile": {
+        "current_title": "ML Engineer",
+        "years_of_experience": 6.4,
+        "headline": "ML Engineer | Building ML-powered solutions"
+      },
+      "reasoning": "ML Engineer, 6.4 yrs; core skills scikit-learn/nlp/reinforcement learning (avg 19 endorsements); strong ML career fit; recruiter response 0.67."
+    },
+    {
+      "rank": 43,
+      "candidate_id": "CAND_0081846",
+      "score": 0.7,
+      "trust": 1.0,
+      "subscores": {
+        "title_career": 1.0,
+        "skills": 0.6324,
+        "semantic": 0.026,
+        "experience": 1.0,
+        "seniority": 1.0,
+        "behavioral": 0.6966
+      },
+      "matched_core_skills": [
+        "deep learning",
+        "machine learning",
+        "python",
+        "pytorch",
+        "scikit-learn"
+      ],
+      "matched_support_skills": [],
+      "flags": [],
+      "profile": {
+        "current_title": "Lead AI Engineer",
+        "years_of_experience": 6.7,
+        "headline": "Lead AI Engineer | LLMs, RAG, Vector Search | ex-Top Tech"
+      },
+      "reasoning": "Lead AI Engineer, 6.7 yrs; core skills python/machine learning/pytorch (avg 22 endorsements); strong ML career fit; recruiter response 0.73."
+    },
+    {
+      "rank": 44,
+      "candidate_id": "CAND_0018499",
+      "score": 0.6988,
+      "trust": 1.0,
+      "subscores": {
+        "title_career": 1.0,
+        "skills": 0.5592,
+        "semantic": 0.0241,
+        "experience": 1.0,
+        "seniority": 1.0,
+        "behavioral": 0.8352
+      },
+      "matched_core_skills": [
+        "deep learning",
+        "langchain",
+        "rag",
+        "scikit-learn"
+      ],
+      "matched_support_skills": [
+        "vector database",
+        "weights & biases"
+      ],
+      "flags": [],
+      "profile": {
+        "current_title": "Senior Machine Learning Engineer",
+        "years_of_experience": 7.2,
+        "headline": "Senior Machine Learning Engineer | Building AI-native search & ranking systems"
+      },
+      "reasoning": "Senior Machine Learning Engineer, 7.2 yrs; core skills scikit-learn/deep learning/langchain (avg 30 endorsements); strong ML career fit; recruiter response 0.61."
+    },
+    {
+      "rank": 45,
+      "candidate_id": "CAND_0039754",
+      "score": 0.6988,
+      "trust": 1.0,
+      "subscores": {
+        "title_career": 1.0,
+        "skills": 0.8339,
+        "semantic": 0.0254,
+        "experience": 0.5,
+        "seniority": 0.8,
+        "behavioral": 0.8006
+      },
+      "matched_core_skills": [
+        "deep learning",
+        "llm",
+        "machine learning",
+        "nlp",
+        "python",
+        "reinforcement learning",
+        "tensorflow"
+      ],
+      "matched_support_skills": [
+        "kubeflow"
+      ],
+      "flags": [],
+      "profile": {
+        "current_title": "Senior Applied Scientist",
+        "years_of_experience": 16.2,
+        "headline": "Senior Applied Scientist | Building AI-native search & ranking systems"
+      },
+      "reasoning": "Senior Applied Scientist, 16.2 yrs; core skills deep learning/python/llm (avg 26 endorsements); strong ML career fit; recruiter response 0.81."
+    },
+    {
+      "rank": 46,
+      "candidate_id": "CAND_0054123",
+      "score": 0.6985,
+      "trust": 1.0,
+      "subscores": {
+        "title_career": 1.0,
+        "skills": 0.6128,
+        "semantic": 0.0355,
+        "experience": 1.0,
+        "seniority": 1.0,
+        "behavioral": 0.7082
+      },
+      "matched_core_skills": [
+        "langchain",
+        "llm",
+        "python",
+        "reinforcement learning",
+        "transformers"
+      ],
+      "matched_support_skills": [
+        "weights & biases"
+      ],
+      "flags": [],
+      "profile": {
+        "current_title": "Applied ML Engineer",
+        "years_of_experience": 4.7,
+        "headline": "Applied ML Engineer | Search, Ranking & Retrieval"
+      },
+      "reasoning": "Applied ML Engineer, 4.7 yrs; core skills llm/transformers/python (avg 32 endorsements); strong ML career fit; recruiter response 0.87."
+    },
+    {
+      "rank": 47,
+      "candidate_id": "CAND_0076904",
+      "score": 0.6981,
+      "trust": 1.0,
+      "subscores": {
+        "title_career": 0.8684,
+        "skills": 0.8,
+        "semantic": 0.0353,
+        "experience": 1.0,
+        "seniority": 1.0,
+        "behavioral": 0.6604
+      },
+      "matched_core_skills": [
+        "deep learning",
+        "llm",
+        "machine learning",
+        "mlops",
+        "nlp",
+        "scikit-learn",
+        "transformers"
+      ],
+      "matched_support_skills": [],
+      "flags": [],
+      "profile": {
+        "current_title": "Senior Data Scientist",
+        "years_of_experience": 4.2,
+        "headline": "Senior Data Scientist | Search, Ranking & Retrieval"
+      },
+      "reasoning": "Senior Data Scientist, 4.2 yrs; core skills machine learning/nlp/transformers (avg 24 endorsements); strong ML career fit; recruiter response 0.54."
+    },
+    {
+      "rank": 48,
+      "candidate_id": "CAND_0037117",
+      "score": 0.6964,
+      "trust": 1.0,
+      "subscores": {
+        "title_career": 1.0,
+        "skills": 0.595,
+        "semantic": 0.0744,
+        "experience": 1.0,
+        "seniority": 1.0,
+        "behavioral": 0.6687
+      },
+      "matched_core_skills": [
+        "deep learning",
+        "machine learning",
+        "rag",
+        "reinforcement learning",
+        "transformers"
+      ],
+      "matched_support_skills": [
+        "airflow"
+      ],
+      "flags": [],
+      "profile": {
+        "current_title": "Computer Vision Engineer",
+        "years_of_experience": 4.6,
+        "headline": "Computer Vision Engineer | Data Science & ML enthusiast"
+      },
+      "reasoning": "Computer Vision Engineer, 4.6 yrs; core skills deep learning/reinforcement learning/machine learning (avg 21 endorsements); strong ML career fit; recruiter response 0.78."
+    },
+    {
+      "rank": 49,
+      "candidate_id": "CAND_0024990",
+      "score": 0.6952,
+      "trust": 1.0,
+      "subscores": {
+        "title_career": 1.0,
+        "skills": 0.6743,
+        "semantic": 0.0533,
+        "experience": 1.0,
+        "seniority": 0.6,
+        "behavioral": 0.7314
+      },
+      "matched_core_skills": [
+        "computer vision",
+        "deep learning",
+        "llm",
+        "mlops",
+        "nlp"
+      ],
+      "matched_support_skills": [
+        "cloud",
+        "kafka",
+        "kubernetes",
+        "mlflow",
+        "vector database"
+      ],
+      "flags": [],
+      "profile": {
+        "current_title": "Junior ML Engineer",
+        "years_of_experience": 5.2,
+        "headline": "Junior ML Engineer | Building ML-powered solutions"
+      },
+      "reasoning": "Junior ML Engineer, 5.2 yrs; core skills llm/mlops/computer vision (avg 25 endorsements); strong ML career fit; recruiter response 0.83."
+    },
+    {
+      "rank": 50,
+      "candidate_id": "CAND_0057563",
+      "score": 0.6951,
+      "trust": 1.0,
+      "subscores": {
+        "title_career": 0.9821,
+        "skills": 0.6557,
+        "semantic": 0.0345,
+        "experience": 1.0,
+        "seniority": 1.0,
+        "behavioral": 0.6412
+      },
+      "matched_core_skills": [
+        "deep learning",
+        "machine learning",
+        "rag",
+        "transformers"
+      ],
+      "matched_support_skills": [
+        "feature engineering",
+        "sql"
+      ],
+      "flags": [],
+      "profile": {
+        "current_title": "NLP Engineer",
+        "years_of_experience": 6.8,
+        "headline": "NLP Engineer | Applied ML | Building intelligent products"
+      },
+      "reasoning": "NLP Engineer, 6.8 yrs; core skills rag/transformers/machine learning (avg 30 endorsements); strong ML career fit; recruiter response 0.83."
+    },
+    {
+      "rank": 51,
+      "candidate_id": "CAND_0095858",
+      "score": 0.6934,
+      "trust": 1.0,
+      "subscores": {
+        "title_career": 0.9342,
+        "skills": 0.731,
+        "semantic": 0.0448,
+        "experience": 1.0,
+        "seniority": 1.0,
+        "behavioral": 0.5806
+      },
+      "matched_core_skills": [
+        "computer vision",
+        "langchain",
+        "llm",
+        "mlops",
+        "python",
+        "pytorch",
+        "reinforcement learning",
+        "scikit-learn"
+      ],
+      "matched_support_skills": [],
+      "flags": [],
+      "profile": {
+        "current_title": "AI Research Engineer",
+        "years_of_experience": 4.3,
+        "headline": "AI Research Engineer | Data Science & ML enthusiast"
+      },
+      "reasoning": "AI Research Engineer, 4.3 yrs; core skills scikit-learn/reinforcement learning/computer vision (avg 11 endorsements); strong ML career fit; recruiter response 0.28."
+    },
+    {
+      "rank": 52,
+      "candidate_id": "CAND_0004972",
+      "score": 0.6933,
+      "trust": 1.0,
+      "subscores": {
+        "title_career": 1.0,
+        "skills": 0.6203,
+        "semantic": 0.0643,
+        "experience": 1.0,
+        "seniority": 1.0,
+        "behavioral": 0.6073
+      },
+      "matched_core_skills": [
+        "llm",
+        "mlops",
+        "pytorch",
+        "rag",
+        "transformers"
+      ],
+      "matched_support_skills": [
+        "data pipelines",
+        "etl",
+        "feature engineering",
+        "weights & biases"
+      ],
+      "flags": [],
+      "profile": {
+        "current_title": "ML Engineer",
+        "years_of_experience": 6.0,
+        "headline": "ML Engineer | Building ML-powered solutions"
+      },
+      "reasoning": "ML Engineer, 6.0 yrs; core skills transformers/mlops/llm (avg 14 endorsements); strong ML career fit; recruiter response 0.74."
+    },
+    {
+      "rank": 53,
+      "candidate_id": "CAND_0037944",
+      "score": 0.6933,
+      "trust": 1.0,
+      "subscores": {
+        "title_career": 0.8684,
+        "skills": 0.7682,
+        "semantic": 0.0275,
+        "experience": 1.0,
+        "seniority": 1.0,
+        "behavioral": 0.6955
+      },
+      "matched_core_skills": [
+        "llm",
+        "machine learning",
+        "nlp",
+        "python",
+        "transformers"
+      ],
+      "matched_support_skills": [
+        "feature engineering"
+      ],
+      "flags": [],
+      "profile": {
+        "current_title": "Senior Data Scientist",
+        "years_of_experience": 4.9,
+        "headline": "Senior Data Scientist | Search, Ranking & Retrieval"
+      },
+      "reasoning": "Senior Data Scientist, 4.9 yrs; core skills python/llm/machine learning (avg 37 endorsements); strong ML career fit; recruiter response 0.42."
+    },
+    {
+      "rank": 54,
+      "candidate_id": "CAND_0079284",
+      "score": 0.6928,
+      "trust": 1.0,
+      "subscores": {
+        "title_career": 1.0,
+        "skills": 0.6234,
+        "semantic": 0.0268,
+        "experience": 1.0,
+        "seniority": 1.0,
+        "behavioral": 0.6527
+      },
+      "matched_core_skills": [
+        "llm",
+        "machine learning",
+        "nlp",
+        "scikit-learn"
+      ],
+      "matched_support_skills": [
+        "feature engineering",
+        "weights & biases"
+      ],
+      "flags": [],
+      "profile": {
+        "current_title": "Machine Learning Engineer",
+        "years_of_experience": 4.9,
+        "headline": "Machine Learning Engineer | Applied ML | Building intelligent products"
+      },
+      "reasoning": "Machine Learning Engineer, 4.9 yrs; core skills nlp/machine learning/llm (avg 32 endorsements); strong ML career fit; recruiter response 0.79."
+    },
+    {
+      "rank": 55,
+      "candidate_id": "CAND_0053591",
+      "score": 0.6925,
+      "trust": 1.0,
+      "subscores": {
+        "title_career": 1.0,
+        "skills": 0.533,
+        "semantic": 0.0251,
+        "experience": 1.0,
+        "seniority": 1.0,
+        "behavioral": 0.8337
+      },
+      "matched_core_skills": [
+        "langchain",
+        "rag",
+        "reinforcement learning",
+        "transformers"
+      ],
+      "matched_support_skills": [
+        "data pipelines",
+        "vector database"
+      ],
+      "flags": [],
+      "profile": {
+        "current_title": "AI Engineer",
+        "years_of_experience": 5.3,
+        "headline": "AI Engineer | Applied ML | Building intelligent products"
+      },
+      "reasoning": "AI Engineer, 5.3 yrs; core skills transformers/langchain/rag (avg 34 endorsements); strong ML career fit; recruiter response 0.81."
+    },
+    {
+      "rank": 56,
+      "candidate_id": "CAND_0071974",
+      "score": 0.6924,
+      "trust": 1.0,
+      "subscores": {
+        "title_career": 1.0,
+        "skills": 0.5501,
+        "semantic": 0.0277,
+        "experience": 1.0,
+        "seniority": 1.0,
+        "behavioral": 0.7954
+      },
+      "matched_core_skills": [
+        "machine learning",
+        "mlops",
+        "rag",
+        "transformers"
+      ],
+      "matched_support_skills": [
+        "vector database"
+      ],
+      "flags": [],
+      "profile": {
+        "current_title": "Senior AI Engineer",
+        "years_of_experience": 7.8,
+        "headline": "Senior AI Engineer | Production ML at scale | 7.8+ yrs"
+      },
+      "reasoning": "Senior AI Engineer, 7.8 yrs; core skills transformers/mlops/machine learning (avg 30 endorsements); strong ML career fit; recruiter response 0.76."
+    },
+    {
+      "rank": 57,
+      "candidate_id": "CAND_0072489",
+      "score": 0.6918,
+      "trust": 1.0,
+      "subscores": {
+        "title_career": 1.0,
+        "skills": 0.592,
+        "semantic": 0.0608,
+        "experience": 1.0,
+        "seniority": 1.0,
+        "behavioral": 0.6562
+      },
+      "matched_core_skills": [
+        "computer vision",
+        "llm",
+        "machine learning",
+        "mlops",
+        "pytorch"
+      ],
+      "matched_support_skills": [
+        "kubeflow",
+        "mlflow"
+      ],
+      "flags": [],
+      "profile": {
+        "current_title": "Computer Vision Engineer",
+        "years_of_experience": 4.4,
+        "headline": "Computer Vision Engineer | Data Science & ML enthusiast"
+      },
+      "reasoning": "Computer Vision Engineer, 4.4 yrs; core skills machine learning/computer vision/mlops (avg 32 endorsements); strong ML career fit; recruiter response 0.66."
+    },
+    {
+      "rank": 58,
+      "candidate_id": "CAND_0058517",
+      "score": 0.691,
+      "trust": 1.0,
+      "subscores": {
+        "title_career": 1.0,
+        "skills": 0.5976,
+        "semantic": 0.0721,
+        "experience": 1.0,
+        "seniority": 1.0,
+        "behavioral": 0.6216
+      },
+      "matched_core_skills": [
+        "computer vision",
+        "deep learning",
+        "machine learning",
+        "mlops",
+        "nlp",
+        "tensorflow"
+      ],
+      "matched_support_skills": [
+        "mlflow",
+        "spark"
+      ],
+      "flags": [],
+      "profile": {
+        "current_title": "Computer Vision Engineer",
+        "years_of_experience": 5.1,
+        "headline": "Computer Vision Engineer | Data Science & ML enthusiast"
+      },
+      "reasoning": "Computer Vision Engineer, 5.1 yrs; core skills nlp/machine learning/computer vision (avg 11 endorsements); strong ML career fit; recruiter response 0.36."
+    },
+    {
+      "rank": 59,
+      "candidate_id": "CAND_0070398",
+      "score": 0.6907,
+      "trust": 1.0,
+      "subscores": {
+        "title_career": 1.0,
+        "skills": 0.6121,
+        "semantic": 0.0232,
+        "experience": 1.0,
+        "seniority": 1.0,
+        "behavioral": 0.6637
+      },
+      "matched_core_skills": [
+        "llm",
+        "python",
+        "pytorch",
+        "rag",
+        "reinforcement learning"
+      ],
+      "matched_support_skills": [
+        "vector database"
+      ],
+      "flags": [],
+      "profile": {
+        "current_title": "Machine Learning Engineer",
+        "years_of_experience": 7.2,
+        "headline": "Machine Learning Engineer | Search, Ranking & Retrieval"
+      },
+      "reasoning": "Machine Learning Engineer, 7.2 yrs; core skills rag/pytorch/python (avg 14 endorsements); strong ML career fit; recruiter response 0.60."
+    },
+    {
+      "rank": 60,
+      "candidate_id": "CAND_0009837",
+      "score": 0.6899,
+      "trust": 1.0,
+      "subscores": {
+        "title_career": 0.8,
+        "skills": 0.855,
+        "semantic": 0.0322,
+        "experience": 1.0,
+        "seniority": 1.0,
+        "behavioral": 0.6578
+      },
+      "matched_core_skills": [
+        "computer vision",
+        "langchain",
+        "llm",
+        "python",
+        "pytorch",
+        "scikit-learn",
+        "tensorflow"
+      ],
+      "matched_support_skills": [
+        "vector database"
+      ],
+      "flags": [],
+      "profile": {
+        "current_title": "Senior Data Scientist",
+        "years_of_experience": 4.3,
+        "headline": "Senior Data Scientist | Search, Ranking & Retrieval"
+      },
+      "reasoning": "Senior Data Scientist, 4.3 yrs; core skills python/llm/pytorch (avg 22 endorsements); strong ML career fit; recruiter response 0.53."
+    },
+    {
+      "rank": 61,
+      "candidate_id": "CAND_0091909",
+      "score": 0.6899,
+      "trust": 1.0,
+      "subscores": {
+        "title_career": 1.0,
+        "skills": 0.5935,
+        "semantic": 0.0317,
+        "experience": 1.0,
+        "seniority": 1.0,
+        "behavioral": 0.6813
+      },
+      "matched_core_skills": [
+        "langchain",
+        "llm",
+        "scikit-learn",
+        "transformers"
+      ],
+      "matched_support_skills": [
+        "mlflow",
+        "vector database"
+      ],
+      "flags": [],
+      "profile": {
+        "current_title": "Machine Learning Engineer",
+        "years_of_experience": 6.9,
+        "headline": "Machine Learning Engineer | ML, NLP, Recommendation Systems"
+      },
+      "reasoning": "Machine Learning Engineer, 6.9 yrs; core skills transformers/langchain/llm (avg 17 endorsements); strong ML career fit; recruiter response 0.65."
+    },
+    {
+      "rank": 62,
+      "candidate_id": "CAND_0067183",
+      "score": 0.6885,
+      "trust": 1.0,
+      "subscores": {
+        "title_career": 0.9323,
+        "skills": 0.6997,
+        "semantic": 0.0596,
+        "experience": 1.0,
+        "seniority": 1.0,
+        "behavioral": 0.5845
+      },
+      "matched_core_skills": [
+        "computer vision",
+        "deep learning",
+        "mlops",
+        "nlp",
+        "rag",
+        "reinforcement learning",
+        "tensorflow"
+      ],
+      "matched_support_skills": [],
+      "flags": [],
+      "profile": {
+        "current_title": "ML Engineer",
+        "years_of_experience": 6.1,
+        "headline": "ML Engineer | Building ML-powered solutions"
+      },
+      "reasoning": "ML Engineer, 6.1 yrs; core skills deep learning/mlops/computer vision (avg 17 endorsements); strong ML career fit; recruiter response 0.42."
+    },
+    {
+      "rank": 63,
+      "candidate_id": "CAND_0059017",
+      "score": 0.6869,
+      "trust": 1.0,
+      "subscores": {
+        "title_career": 0.9342,
+        "skills": 0.631,
+        "semantic": 0.0493,
+        "experience": 1.0,
+        "seniority": 1.0,
+        "behavioral": 0.7191
+      },
+      "matched_core_skills": [
+        "llm",
+        "machine learning",
+        "python",
+        "tensorflow",
+        "transformers"
+      ],
+      "matched_support_skills": [
+        "cloud",
+        "feature engineering",
+        "vector database"
+      ],
+      "flags": [],
+      "profile": {
+        "current_title": "AI Research Engineer",
+        "years_of_experience": 6.8,
+        "headline": "AI Research Engineer | 6.8 yrs in analytics & ML"
+      },
+      "reasoning": "AI Research Engineer, 6.8 yrs; core skills transformers/tensorflow/llm (avg 9 endorsements); strong ML career fit; recruiter response 0.75."
+    },
+    {
+      "rank": 64,
+      "candidate_id": "CAND_0082489",
+      "score": 0.6866,
+      "trust": 1.0,
+      "subscores": {
+        "title_career": 0.9858,
+        "skills": 0.5858,
+        "semantic": 0.0577,
+        "experience": 1.0,
+        "seniority": 1.0,
+        "behavioral": 0.6655
+      },
+      "matched_core_skills": [
+        "langchain",
+        "mlops",
+        "rag",
+        "tensorflow",
+        "transformers"
+      ],
+      "matched_support_skills": [
+        "feature engineering",
+        "kubeflow",
+        "mlflow",
+        "weights & biases"
+      ],
+      "flags": [],
+      "profile": {
+        "current_title": "ML Engineer",
+        "years_of_experience": 5.3,
+        "headline": "ML Engineer | Data Science & ML enthusiast"
+      },
+      "reasoning": "ML Engineer, 5.3 yrs; core skills langchain/rag/transformers (avg 20 endorsements); strong ML career fit; recruiter response 0.71."
+    },
+    {
+      "rank": 65,
+      "candidate_id": "CAND_0069386",
+      "score": 0.6865,
+      "trust": 1.0,
+      "subscores": {
+        "title_career": 1.0,
+        "skills": 0.6206,
+        "semantic": 0.0519,
+        "experience": 0.825,
+        "seniority": 1.0,
+        "behavioral": 0.7146
+      },
+      "matched_core_skills": [
+        "deep learning",
+        "langchain",
+        "llm",
+        "mlops",
+        "scikit-learn",
+        "tensorflow"
+      ],
+      "matched_support_skills": [
+        "data pipelines"
+      ],
+      "flags": [],
+      "profile": {
+        "current_title": "ML Engineer",
+        "years_of_experience": 3.5,
+        "headline": "ML Engineer | Data Science & ML enthusiast"
+      },
+      "reasoning": "ML Engineer, 3.5 yrs; core skills langchain/llm/mlops (avg 24 endorsements); strong ML career fit; recruiter response 0.66."
+    },
+    {
+      "rank": 66,
+      "candidate_id": "CAND_0011923",
+      "score": 0.6852,
+      "trust": 1.0,
+      "subscores": {
+        "title_career": 0.9342,
+        "skills": 0.6949,
+        "semantic": 0.0547,
+        "experience": 1.0,
+        "seniority": 1.0,
+        "behavioral": 0.5688
+      },
+      "matched_core_skills": [
+        "llm",
+        "machine learning",
+        "mlops",
+        "scikit-learn",
+        "tensorflow",
+        "transformers"
+      ],
+      "matched_support_skills": [
+        "mlflow"
+      ],
+      "flags": [],
+      "profile": {
+        "current_title": "AI Research Engineer",
+        "years_of_experience": 4.0,
+        "headline": "AI Research Engineer | Building ML-powered solutions"
+      },
+      "reasoning": "AI Research Engineer, 4.0 yrs; core skills scikit-learn/transformers/llm (avg 27 endorsements); strong ML career fit; recruiter response 0.27."
+    },
+    {
+      "rank": 67,
+      "candidate_id": "CAND_0013393",
+      "score": 0.685,
+      "trust": 1.0,
+      "subscores": {
+        "title_career": 0.9583,
+        "skills": 0.6274,
+        "semantic": 0.0513,
+        "experience": 1.0,
+        "seniority": 1.0,
+        "behavioral": 0.6476
+      },
+      "matched_core_skills": [
+        "computer vision",
+        "pytorch",
+        "reinforcement learning",
+        "tensorflow",
+        "transformers"
+      ],
+      "matched_support_skills": [
+        "mlflow",
+        "vector database"
+      ],
+      "flags": [],
+      "profile": {
+        "current_title": "ML Engineer",
+        "years_of_experience": 5.3,
+        "headline": "ML Engineer | 5.3 yrs in analytics & ML"
+      },
+      "reasoning": "ML Engineer, 5.3 yrs; core skills transformers/computer vision/tensorflow (avg 20 endorsements); strong ML career fit; recruiter response 0.33."
+    },
+    {
+      "rank": 68,
+      "candidate_id": "CAND_0049538",
+      "score": 0.6841,
+      "trust": 1.0,
+      "subscores": {
+        "title_career": 0.9054,
+        "skills": 0.6807,
+        "semantic": 0.038,
+        "experience": 1.0,
+        "seniority": 1.0,
+        "behavioral": 0.6857
+      },
+      "matched_core_skills": [
+        "computer vision",
+        "deep learning",
+        "llm",
+        "pytorch"
+      ],
+      "matched_support_skills": [
+        "feature engineering",
+        "mlflow",
+        "vector database"
+      ],
+      "flags": [],
+      "profile": {
+        "current_title": "Applied ML Engineer",
+        "years_of_experience": 5.8,
+        "headline": "Applied ML Engineer | Search, Ranking & Retrieval"
+      },
+      "reasoning": "Applied ML Engineer, 5.8 yrs; core skills llm/pytorch/deep learning (avg 18 endorsements); strong ML career fit; recruiter response 0.72."
+    },
+    {
+      "rank": 69,
+      "candidate_id": "CAND_0015578",
+      "score": 0.6839,
+      "trust": 1.0,
+      "subscores": {
+        "title_career": 0.865,
+        "skills": 0.7572,
+        "semantic": 0.0253,
+        "experience": 1.0,
+        "seniority": 1.0,
+        "behavioral": 0.6511
+      },
+      "matched_core_skills": [
+        "machine learning",
+        "nlp",
+        "rag",
+        "scikit-learn",
+        "transformers"
+      ],
+      "matched_support_skills": [
+        "kafka",
+        "mlflow",
+        "vector database"
+      ],
+      "flags": [],
+      "profile": {
+        "current_title": "AI Engineer",
+        "years_of_experience": 5.4,
+        "headline": "AI Engineer | ML, NLP, Recommendation Systems"
+      },
+      "reasoning": "AI Engineer, 5.4 yrs; core skills nlp/machine learning/scikit-learn (avg 37 endorsements); strong ML career fit; recruiter response 0.65."
+    },
+    {
+      "rank": 70,
+      "candidate_id": "CAND_0001819",
+      "score": 0.6833,
+      "trust": 1.0,
+      "subscores": {
+        "title_career": 1.0,
+        "skills": 0.5373,
+        "semantic": 0.0424,
+        "experience": 1.0,
+        "seniority": 1.0,
+        "behavioral": 0.7228
+      },
+      "matched_core_skills": [
+        "computer vision",
+        "nlp",
+        "pytorch",
+        "rag"
+      ],
+      "matched_support_skills": [
+        "feature engineering"
+      ],
+      "flags": [],
+      "profile": {
+        "current_title": "ML Engineer",
+        "years_of_experience": 4.4,
+        "headline": "ML Engineer | 4.4 yrs in analytics & ML"
+      },
+      "reasoning": "ML Engineer, 4.4 yrs; core skills computer vision/nlp/rag (avg 26 endorsements); strong ML career fit; recruiter response 0.75."
+    },
+    {
+      "rank": 71,
+      "candidate_id": "CAND_0008425",
+      "score": 0.6826,
+      "trust": 1.0,
+      "subscores": {
+        "title_career": 1.0,
+        "skills": 0.565,
+        "semantic": 0.0293,
+        "experience": 1.0,
+        "seniority": 1.0,
+        "behavioral": 0.6808
+      },
+      "matched_core_skills": [
+        "nlp",
+        "python",
+        "tensorflow",
+        "transformers"
+      ],
+      "matched_support_skills": [
+        "weights & biases"
+      ],
+      "flags": [],
+      "profile": {
+        "current_title": "Senior NLP Engineer",
+        "years_of_experience": 7.8,
+        "headline": "Senior NLP Engineer | Production ML at scale | 7.8+ yrs"
+      },
+      "reasoning": "Senior NLP Engineer, 7.8 yrs; core skills transformers/python/tensorflow (avg 38 endorsements); strong ML career fit; recruiter response 0.66."
+    },
+    {
+      "rank": 72,
+      "candidate_id": "CAND_0042029",
+      "score": 0.6808,
+      "trust": 1.0,
+      "subscores": {
+        "title_career": 0.8684,
+        "skills": 0.7106,
+        "semantic": 0.0346,
+        "experience": 1.0,
+        "seniority": 1.0,
+        "behavioral": 0.6956
+      },
+      "matched_core_skills": [
+        "deep learning",
+        "nlp",
+        "pytorch",
+        "rag",
+        "transformers"
+      ],
+      "matched_support_skills": [
+        "feature engineering"
+      ],
+      "flags": [],
+      "profile": {
+        "current_title": "Senior Data Scientist",
+        "years_of_experience": 6.5,
+        "headline": "Senior Data Scientist | Search, Ranking & Retrieval"
+      },
+      "reasoning": "Senior Data Scientist, 6.5 yrs; core skills deep learning/nlp/rag (avg 32 endorsements); strong ML career fit; recruiter response 0.67."
+    },
+    {
+      "rank": 73,
+      "candidate_id": "CAND_0055905",
+      "score": 0.6806,
+      "trust": 1.0,
+      "subscores": {
+        "title_career": 1.0,
+        "skills": 0.543,
+        "semantic": 0.023,
+        "experience": 1.0,
+        "seniority": 1.0,
+        "behavioral": 0.7177
+      },
+      "matched_core_skills": [
+        "langchain",
+        "llm",
+        "python",
+        "transformers"
+      ],
+      "matched_support_skills": [],
+      "flags": [],
+      "profile": {
+        "current_title": "Senior Machine Learning Engineer",
+        "years_of_experience": 8.1,
+        "headline": "Senior Machine Learning Engineer | LLMs, RAG, Vector Search | ex-Top Tech"
+      },
+      "reasoning": "Senior Machine Learning Engineer, 8.1 yrs; core skills langchain/python/transformers (avg 43 endorsements); strong ML career fit; recruiter response 0.87."
+    },
+    {
+      "rank": 74,
+      "candidate_id": "CAND_0052682",
+      "score": 0.6793,
+      "trust": 1.0,
+      "subscores": {
+        "title_career": 1.0,
+        "skills": 0.4855,
+        "semantic": 0.0313,
+        "experience": 1.0,
+        "seniority": 1.0,
+        "behavioral": 0.8095
+      },
+      "matched_core_skills": [
+        "llm",
+        "python",
+        "pytorch"
+      ],
+      "matched_support_skills": [
+        "vector database"
+      ],
+      "flags": [],
+      "profile": {
+        "current_title": "NLP Engineer",
+        "years_of_experience": 6.6,
+        "headline": "NLP Engineer | Applied ML | Building intelligent products"
+      },
+      "reasoning": "NLP Engineer, 6.6 yrs; core skills pytorch/python/llm (avg 30 endorsements); strong ML career fit; recruiter response 0.88."
+    },
+    {
+      "rank": 75,
+      "candidate_id": "CAND_0019210",
+      "score": 0.6775,
+      "trust": 1.0,
+      "subscores": {
+        "title_career": 1.0,
+        "skills": 0.6017,
+        "semantic": 0.0595,
+        "experience": 1.0,
+        "seniority": 1.0,
+        "behavioral": 0.52
+      },
+      "matched_core_skills": [
+        "computer vision",
+        "python",
+        "tensorflow",
+        "transformers"
+      ],
+      "matched_support_skills": [
+        "cloud",
+        "vector database"
+      ],
+      "flags": [],
+      "profile": {
+        "current_title": "ML Engineer",
+        "years_of_experience": 4.4,
+        "headline": "ML Engineer | Data Science & ML enthusiast"
+      },
+      "reasoning": "ML Engineer, 4.4 yrs; core skills tensorflow/transformers/computer vision (avg 42 endorsements); strong ML career fit; recruiter response 0.27."
+    },
+    {
+      "rank": 76,
+      "candidate_id": "CAND_0072660",
+      "score": 0.677,
+      "trust": 1.0,
+      "subscores": {
+        "title_career": 1.0,
+        "skills": 0.5803,
+        "semantic": 0.0322,
+        "experience": 1.0,
+        "seniority": 1.0,
+        "behavioral": 0.5991
+      },
+      "matched_core_skills": [
+        "nlp",
+        "python",
+        "pytorch"
+      ],
+      "matched_support_skills": [
+        "feature engineering",
+        "kubeflow",
+        "vector database",
+        "weights & biases"
+      ],
+      "flags": [],
+      "profile": {
+        "current_title": "Machine Learning Engineer",
+        "years_of_experience": 7.1,
+        "headline": "Machine Learning Engineer | ML, NLP, Recommendation Systems"
+      },
+      "reasoning": "Machine Learning Engineer, 7.1 yrs; core skills pytorch/python/nlp (avg 21 endorsements); strong ML career fit; recruiter response 0.53."
+    },
+    {
+      "rank": 77,
+      "candidate_id": "CAND_0033352",
+      "score": 0.6767,
+      "trust": 1.0,
+      "subscores": {
+        "title_career": 1.0,
+        "skills": 0.5582,
+        "semantic": 0.0633,
+        "experience": 1.0,
+        "seniority": 1.0,
+        "behavioral": 0.5945
+      },
+      "matched_core_skills": [
+        "langchain",
+        "llm",
+        "machine learning",
+        "transformers"
+      ],
+      "matched_support_skills": [
+        "docker",
+        "vector database"
+      ],
+      "flags": [],
+      "profile": {
+        "current_title": "Computer Vision Engineer",
+        "years_of_experience": 5.0,
+        "headline": "Computer Vision Engineer | Building ML-powered solutions"
+      },
+      "reasoning": "Computer Vision Engineer, 5.0 yrs; core skills transformers/machine learning/llm (avg 28 endorsements); strong ML career fit; recruiter response 0.50."
+    },
+    {
+      "rank": 78,
+      "candidate_id": "CAND_0099347",
+      "score": 0.6762,
+      "trust": 1.0,
+      "subscores": {
+        "title_career": 1.0,
+        "skills": 0.5571,
+        "semantic": 0.0553,
+        "experience": 0.825,
+        "seniority": 1.0,
+        "behavioral": 0.7507
+      },
+      "matched_core_skills": [
+        "computer vision",
+        "langchain",
+        "machine learning",
+        "reinforcement learning",
+        "transformers"
+      ],
+      "matched_support_skills": [],
+      "flags": [],
+      "profile": {
+        "current_title": "Computer Vision Engineer",
+        "years_of_experience": 3.5,
+        "headline": "Computer Vision Engineer | Data Science & ML enthusiast"
+      },
+      "reasoning": "Computer Vision Engineer, 3.5 yrs; core skills transformers/reinforcement learning/computer vision (avg 32 endorsements); strong ML career fit; recruiter response 0.86."
+    },
+    {
+      "rank": 79,
+      "candidate_id": "CAND_0062115",
+      "score": 0.6737,
+      "trust": 1.0,
+      "subscores": {
+        "title_career": 1.0,
+        "skills": 0.5707,
+        "semantic": 0.059,
+        "experience": 0.965,
+        "seniority": 1.0,
+        "behavioral": 0.5801
+      },
+      "matched_core_skills": [
+        "llm",
+        "machine learning",
+        "mlops",
+        "pytorch",
+        "reinforcement learning"
+      ],
+      "matched_support_skills": [
+        "feature engineering",
+        "kubernetes",
+        "weights & biases"
+      ],
+      "flags": [],
+      "profile": {
+        "current_title": "ML Engineer",
+        "years_of_experience": 3.9,
+        "headline": "ML Engineer | 3.9 yrs in analytics & ML"
+      },
+      "reasoning": "ML Engineer, 3.9 yrs; core skills machine learning/pytorch/reinforcement learning (avg 11 endorsements); strong ML career fit; recruiter response 0.76."
+    },
+    {
+      "rank": 80,
+      "candidate_id": "CAND_0010408",
+      "score": 0.6735,
+      "trust": 1.0,
+      "subscores": {
+        "title_career": 0.9716,
+        "skills": 0.6456,
+        "semantic": 0.0591,
+        "experience": 1.0,
+        "seniority": 0.6,
+        "behavioral": 0.67
+      },
+      "matched_core_skills": [
+        "computer vision",
+        "deep learning",
+        "langchain",
+        "tensorflow",
+        "transformers"
+      ],
+      "matched_support_skills": [
+        "cloud",
+        "kubeflow",
+        "vector database"
+      ],
+      "flags": [],
+      "profile": {
+        "current_title": "Junior ML Engineer",
+        "years_of_experience": 5.7,
+        "headline": "Junior ML Engineer | Building ML-powered solutions"
+      },
+      "reasoning": "Junior ML Engineer, 5.7 yrs; core skills tensorflow/langchain/transformers (avg 23 endorsements); strong ML career fit; recruiter response 0.36."
+    },
+    {
+      "rank": 81,
+      "candidate_id": "CAND_0020350",
+      "score": 0.6734,
+      "trust": 1.0,
+      "subscores": {
+        "title_career": 1.0,
+        "skills": 0.5394,
+        "semantic": 0.0285,
+        "experience": 1.0,
+        "seniority": 1.0,
+        "behavioral": 0.6571
+      },
+      "matched_core_skills": [
+        "llm",
+        "mlops",
+        "nlp",
+        "transformers"
+      ],
+      "matched_support_skills": [
+        "vector database"
+      ],
+      "flags": [],
+      "profile": {
+        "current_title": "AI Engineer",
+        "years_of_experience": 5.8,
+        "headline": "AI Engineer | Applied ML | Building intelligent products"
+      },
+      "reasoning": "AI Engineer, 5.8 yrs; core skills transformers/nlp/llm (avg 33 endorsements); strong ML career fit; recruiter response 0.58."
+    },
+    {
+      "rank": 82,
+      "candidate_id": "CAND_0046924",
+      "score": 0.6734,
+      "trust": 1.0,
+      "subscores": {
+        "title_career": 0.99,
+        "skills": 0.5603,
+        "semantic": 0.0484,
+        "experience": 1.0,
+        "seniority": 1.0,
+        "behavioral": 0.61
+      },
+      "matched_core_skills": [
+        "computer vision",
+        "deep learning",
+        "mlops",
+        "rag"
+      ],
+      "matched_support_skills": [
+        "feature engineering",
+        "kubeflow",
+        "vector database"
+      ],
+      "flags": [],
+      "profile": {
+        "current_title": "Computer Vision Engineer",
+        "years_of_experience": 6.3,
+        "headline": "Computer Vision Engineer | Building ML-powered solutions"
+      },
+      "reasoning": "Computer Vision Engineer, 6.3 yrs; core skills computer vision/mlops/deep learning (avg 20 endorsements); strong ML career fit; recruiter response 0.61."
+    },
+    {
+      "rank": 83,
+      "candidate_id": "CAND_0008978",
+      "score": 0.6727,
+      "trust": 1.0,
+      "subscores": {
+        "title_career": 0.8874,
+        "skills": 0.7845,
+        "semantic": 0.0458,
+        "experience": 1.0,
+        "seniority": 0.6,
+        "behavioral": 0.6162
+      },
+      "matched_core_skills": [
+        "deep learning",
+        "llm",
+        "machine learning",
+        "mlops",
+        "nlp",
+        "reinforcement learning"
+      ],
+      "matched_support_skills": [
+        "feature engineering",
+        "kubeflow",
+        "mlflow",
+        "vector database"
+      ],
+      "flags": [],
+      "profile": {
+        "current_title": "Junior ML Engineer",
+        "years_of_experience": 6.7,
+        "headline": "Junior ML Engineer | 6.7 yrs in analytics & ML"
+      },
+      "reasoning": "Junior ML Engineer, 6.7 yrs; core skills llm/nlp/reinforcement learning (avg 24 endorsements); strong ML career fit; recruiter response 0.29."
+    },
+    {
+      "rank": 84,
+      "candidate_id": "CAND_0079387",
+      "score": 0.6718,
+      "trust": 1.0,
+      "subscores": {
+        "title_career": 1.0,
+        "skills": 0.4756,
+        "semantic": 0.0274,
+        "experience": 1.0,
+        "seniority": 1.0,
+        "behavioral": 0.7726
+      },
+      "matched_core_skills": [
+        "python",
+        "reinforcement learning",
+        "scikit-learn",
+        "transformers"
+      ],
+      "matched_support_skills": [
+        "kubeflow"
+      ],
+      "flags": [],
+      "profile": {
+        "current_title": "AI Engineer",
+        "years_of_experience": 6.9,
+        "headline": "AI Engineer | Applied ML | Building intelligent products"
+      },
+      "reasoning": "AI Engineer, 6.9 yrs; core skills transformers/scikit-learn/python (avg 30 endorsements); strong ML career fit; recruiter response 0.81."
+    },
+    {
+      "rank": 85,
+      "candidate_id": "CAND_0047907",
+      "score": 0.6717,
+      "trust": 1.0,
+      "subscores": {
+        "title_career": 0.9342,
+        "skills": 0.6054,
+        "semantic": 0.0614,
+        "experience": 1.0,
+        "seniority": 1.0,
+        "behavioral": 0.626
+      },
+      "matched_core_skills": [
+        "computer vision",
+        "llm",
+        "nlp",
+        "scikit-learn",
+        "transformers"
+      ],
+      "matched_support_skills": [
+        "weights & biases"
+      ],
+      "flags": [],
+      "profile": {
+        "current_title": "AI Research Engineer",
+        "years_of_experience": 6.6,
+        "headline": "AI Research Engineer | 6.6 yrs in analytics & ML"
+      },
+      "reasoning": "AI Research Engineer, 6.6 yrs; core skills transformers/llm/computer vision (avg 18 endorsements); strong ML career fit; recruiter response 0.48."
+    },
+    {
+      "rank": 86,
+      "candidate_id": "CAND_0027691",
+      "score": 0.6716,
+      "trust": 1.0,
+      "subscores": {
+        "title_career": 1.0,
+        "skills": 0.4983,
+        "semantic": 0.0316,
+        "experience": 1.0,
+        "seniority": 1.0,
+        "behavioral": 0.7194
+      },
+      "matched_core_skills": [
+        "computer vision",
+        "python",
+        "scikit-learn",
+        "tensorflow"
+      ],
+      "matched_support_skills": [
+        "mlflow"
+      ],
+      "flags": [],
+      "profile": {
+        "current_title": "NLP Engineer",
+        "years_of_experience": 6.5,
+        "headline": "NLP Engineer | ML, NLP, Recommendation Systems"
+      },
+      "reasoning": "NLP Engineer, 6.5 yrs; core skills python/computer vision/scikit-learn (avg 24 endorsements); strong ML career fit; recruiter response 0.68."
+    },
+    {
+      "rank": 87,
+      "candidate_id": "CAND_0092255",
+      "score": 0.6714,
+      "trust": 1.0,
+      "subscores": {
+        "title_career": 0.9859,
+        "skills": 0.521,
+        "semantic": 0.0577,
+        "experience": 1.0,
+        "seniority": 1.0,
+        "behavioral": 0.6681
+      },
+      "matched_core_skills": [
+        "machine learning",
+        "mlops",
+        "pytorch",
+        "rag"
+      ],
+      "matched_support_skills": [],
+      "flags": [],
+      "profile": {
+        "current_title": "ML Engineer",
+        "years_of_experience": 5.2,
+        "headline": "ML Engineer | Data Science & ML enthusiast"
+      },
+      "reasoning": "ML Engineer, 5.2 yrs; core skills pytorch/rag/mlops (avg 45 endorsements); strong ML career fit; recruiter response 0.38."
+    },
+    {
+      "rank": 88,
+      "candidate_id": "CAND_0048660",
+      "score": 0.6712,
+      "trust": 0.95,
+      "subscores": {
+        "title_career": 0.9858,
+        "skills": 0.7151,
+        "semantic": 0.0648,
+        "experience": 1.0,
+        "seniority": 1.0,
+        "behavioral": 0.5629
+      },
+      "matched_core_skills": [
+        "deep learning",
+        "langchain",
+        "machine learning",
+        "python",
+        "pytorch",
+        "transformers"
+      ],
+      "matched_support_skills": [
+        "etl",
+        "kubeflow",
+        "mlflow",
+        "vector database"
+      ],
+      "flags": [
+        "unverified"
+      ],
+      "profile": {
+        "current_title": "ML Engineer",
+        "years_of_experience": 5.2,
+        "headline": "ML Engineer | Data Science & ML enthusiast"
+      },
+      "reasoning": "ML Engineer, 5.2 yrs; core skills transformers/python/langchain (avg 17 endorsements); strong ML career fit; recruiter response 0.32; flags: unverified."
+    },
+    {
+      "rank": 89,
+      "candidate_id": "CAND_0030348",
+      "score": 0.6708,
+      "trust": 1.0,
+      "subscores": {
+        "title_career": 0.9716,
+        "skills": 0.5377,
+        "semantic": 0.0324,
+        "experience": 1.0,
+        "seniority": 1.0,
+        "behavioral": 0.7033
+      },
+      "matched_core_skills": [
+        "deep learning",
+        "mlops",
+        "python",
+        "pytorch"
+      ],
+      "matched_support_skills": [],
+      "flags": [],
+      "profile": {
+        "current_title": "Machine Learning Engineer",
+        "years_of_experience": 4.5,
+        "headline": "Machine Learning Engineer | ML, NLP, Recommendation Systems"
+      },
+      "reasoning": "Machine Learning Engineer, 4.5 yrs; core skills pytorch/python/deep learning (avg 23 endorsements); strong ML career fit; recruiter response 0.54."
+    },
+    {
+      "rank": 90,
+      "candidate_id": "CAND_0089889",
+      "score": 0.6706,
+      "trust": 1.0,
+      "subscores": {
+        "title_career": 0.8,
+        "skills": 0.7524,
+        "semantic": 0.052,
+        "experience": 1.0,
+        "seniority": 1.0,
+        "behavioral": 0.6719
+      },
+      "matched_core_skills": [
+        "computer vision",
+        "mlops",
+        "nlp",
+        "python",
+        "pytorch",
+        "scikit-learn",
+        "tensorflow"
+      ],
+      "matched_support_skills": [
+        "feature engineering",
+        "kubernetes",
+        "mlflow",
+        "vector database"
+      ],
+      "flags": [],
+      "profile": {
+        "current_title": "Data Scientist",
+        "years_of_experience": 4.3,
+        "headline": "Data Scientist | Data Science & ML enthusiast"
+      },
+      "reasoning": "Data Scientist, 4.3 yrs; core skills tensorflow/pytorch/mlops (avg 15 endorsements); strong ML career fit; recruiter response 0.79."
+    },
+    {
+      "rank": 91,
+      "candidate_id": "CAND_0041594",
+      "score": 0.6696,
+      "trust": 1.0,
+      "subscores": {
+        "title_career": 0.991,
+        "skills": 0.5013,
+        "semantic": 0.0579,
+        "experience": 1.0,
+        "seniority": 1.0,
+        "behavioral": 0.68
+      },
+      "matched_core_skills": [
+        "llm",
+        "mlops",
+        "nlp",
+        "transformers"
+      ],
+      "matched_support_skills": [
+        "kubeflow"
+      ],
+      "flags": [],
+      "profile": {
+        "current_title": "Computer Vision Engineer",
+        "years_of_experience": 4.3,
+        "headline": "Computer Vision Engineer | 4.3 yrs in analytics & ML"
+      },
+      "reasoning": "Computer Vision Engineer, 4.3 yrs; core skills transformers/llm/nlp (avg 22 endorsements); strong ML career fit; recruiter response 0.79."
+    },
+    {
+      "rank": 92,
+      "candidate_id": "CAND_0030468",
+      "score": 0.6693,
+      "trust": 1.0,
+      "subscores": {
+        "title_career": 1.0,
+        "skills": 0.48,
+        "semantic": 0.0248,
+        "experience": 1.0,
+        "seniority": 1.0,
+        "behavioral": 0.7468
+      },
+      "matched_core_skills": [
+        "computer vision",
+        "machine learning",
+        "tensorflow"
+      ],
+      "matched_support_skills": [
+        "vector database"
+      ],
+      "flags": [],
+      "profile": {
+        "current_title": "Senior Applied Scientist",
+        "years_of_experience": 5.4,
+        "headline": "Senior Engineer | Search & Discovery Infrastructure"
+      },
+      "reasoning": "Senior Applied Scientist, 5.4 yrs; core skills machine learning/tensorflow/computer vision (avg 30 endorsements); strong ML career fit; recruiter response 0.78."
+    },
+    {
+      "rank": 93,
+      "candidate_id": "CAND_0082314",
+      "score": 0.6693,
+      "trust": 1.0,
+      "subscores": {
+        "title_career": 1.0,
+        "skills": 0.6023,
+        "semantic": 0.0644,
+        "experience": 1.0,
+        "seniority": 0.6,
+        "behavioral": 0.6429
+      },
+      "matched_core_skills": [
+        "computer vision",
+        "deep learning",
+        "pytorch",
+        "tensorflow"
+      ],
+      "matched_support_skills": [
+        "feature engineering",
+        "kubeflow",
+        "spark",
+        "vector database"
+      ],
+      "flags": [],
+      "profile": {
+        "current_title": "Junior ML Engineer",
+        "years_of_experience": 4.0,
+        "headline": "Junior ML Engineer | Building ML-powered solutions"
+      },
+      "reasoning": "Junior ML Engineer, 4.0 yrs; core skills pytorch/deep learning/tensorflow (avg 34 endorsements); strong ML career fit; recruiter response 0.86."
+    },
+    {
+      "rank": 94,
+      "candidate_id": "CAND_0022812",
+      "score": 0.669,
+      "trust": 0.92,
+      "subscores": {
+        "title_career": 0.9148,
+        "skills": 0.9115,
+        "semantic": 0.0346,
+        "experience": 1.0,
+        "seniority": 1.0,
+        "behavioral": 0.5646
+      },
+      "matched_core_skills": [
+        "langchain",
+        "llm",
+        "mlops",
+        "nlp",
+        "reinforcement learning",
+        "tensorflow",
+        "transformers"
+      ],
+      "matched_support_skills": [
+        "feature engineering",
+        "spark",
+        "vector database"
+      ],
+      "flags": [
+        "no_assessment_backing"
+      ],
+      "profile": {
+        "current_title": "Applied ML Engineer",
+        "years_of_experience": 4.5,
+        "headline": "Applied ML Engineer | Applied ML | Building intelligent products"
+      },
+      "reasoning": "Applied ML Engineer, 4.5 yrs; core skills nlp/llm/tensorflow (avg 25 endorsements); strong ML career fit; recruiter response 0.79; flags: no_assessment_backing."
+    },
+    {
+      "rank": 95,
+      "candidate_id": "CAND_0001610",
+      "score": 0.6687,
+      "trust": 0.92,
+      "subscores": {
+        "title_career": 0.9801,
+        "skills": 0.9378,
+        "semantic": 0.0328,
+        "experience": 0.65,
+        "seniority": 1.0,
+        "behavioral": 0.6406
+      },
+      "matched_core_skills": [
+        "computer vision",
+        "deep learning",
+        "llm",
+        "nlp",
+        "pytorch",
+        "reinforcement learning",
+        "scikit-learn",
+        "transformers"
+      ],
+      "matched_support_skills": [
+        "feature engineering",
+        "kubeflow",
+        "vector database"
+      ],
+      "flags": [
+        "no_assessment_backing"
+      ],
+      "profile": {
+        "current_title": "Machine Learning Engineer",
+        "years_of_experience": 3.0,
+        "headline": "Machine Learning Engineer | Applied ML | Building intelligent products"
+      },
+      "reasoning": "Machine Learning Engineer, 3.0 yrs; core skills scikit-learn/llm/pytorch (avg 23 endorsements); strong ML career fit; recruiter response 0.57; flags: no_assessment_backing."
+    },
+    {
+      "rank": 96,
+      "candidate_id": "CAND_0063862",
+      "score": 0.6681,
+      "trust": 1.0,
+      "subscores": {
+        "title_career": 1.0,
+        "skills": 0.4884,
+        "semantic": 0.0549,
+        "experience": 1.0,
+        "seniority": 1.0,
+        "behavioral": 0.6747
+      },
+      "matched_core_skills": [
+        "computer vision",
+        "langchain",
+        "pytorch",
+        "reinforcement learning"
+      ],
+      "matched_support_skills": [
+        "kubeflow",
+        "vector database",
+        "weights & biases"
+      ],
+      "flags": [],
+      "profile": {
+        "current_title": "ML Engineer",
+        "years_of_experience": 5.3,
+        "headline": "ML Engineer | Building ML-powered solutions"
+      },
+      "reasoning": "ML Engineer, 5.3 yrs; core skills reinforcement learning/computer vision/langchain (avg 30 endorsements); strong ML career fit; recruiter response 0.82."
+    },
+    {
+      "rank": 97,
+      "candidate_id": "CAND_0007460",
+      "score": 0.6677,
+      "trust": 1.0,
+      "subscores": {
+        "title_career": 1.0,
+        "skills": 0.5012,
+        "semantic": 0.0303,
+        "experience": 1.0,
+        "seniority": 1.0,
+        "behavioral": 0.6828
+      },
+      "matched_core_skills": [
+        "computer vision",
+        "langchain",
+        "nlp",
+        "rag"
+      ],
+      "matched_support_skills": [
+        "airflow"
+      ],
+      "flags": [],
+      "profile": {
+        "current_title": "AI Engineer",
+        "years_of_experience": 4.7,
+        "headline": "AI Engineer | ML, NLP, Recommendation Systems"
+      },
+      "reasoning": "AI Engineer, 4.7 yrs; core skills nlp/computer vision/langchain (avg 37 endorsements); strong ML career fit; recruiter response 0.48."
+    },
+    {
+      "rank": 98,
+      "candidate_id": "CAND_0015760",
+      "score": 0.6677,
+      "trust": 1.0,
+      "subscores": {
+        "title_career": 0.9342,
+        "skills": 0.5616,
+        "semantic": 0.0449,
+        "experience": 1.0,
+        "seniority": 1.0,
+        "behavioral": 0.705
+      },
+      "matched_core_skills": [
+        "langchain",
+        "llm",
+        "mlops",
+        "python",
+        "transformers"
+      ],
+      "matched_support_skills": [
+        "kafka",
+        "kubeflow"
+      ],
+      "flags": [],
+      "profile": {
+        "current_title": "AI Research Engineer",
+        "years_of_experience": 4.4,
+        "headline": "AI Research Engineer | Data Science & ML enthusiast"
+      },
+      "reasoning": "AI Research Engineer, 4.4 yrs; core skills python/langchain/mlops (avg 26 endorsements); strong ML career fit; recruiter response 0.64."
+    },
+    {
+      "rank": 99,
+      "candidate_id": "CAND_0034400",
+      "score": 0.6664,
+      "trust": 1.0,
+      "subscores": {
+        "title_career": 1.0,
+        "skills": 0.5944,
+        "semantic": 0.0495,
+        "experience": 0.93,
+        "seniority": 1.0,
+        "behavioral": 0.5153
+      },
+      "matched_core_skills": [
+        "computer vision",
+        "llm",
+        "machine learning",
+        "python"
+      ],
+      "matched_support_skills": [
+        "vector database"
+      ],
+      "flags": [],
+      "profile": {
+        "current_title": "ML Engineer",
+        "years_of_experience": 3.8,
+        "headline": "ML Engineer | Building ML-powered solutions"
+      },
+      "reasoning": "ML Engineer, 3.8 yrs; core skills computer vision/machine learning/python (avg 48 endorsements); strong ML career fit; recruiter response 0.35."
+    },
+    {
+      "rank": 100,
+      "candidate_id": "CAND_0007391",
+      "score": 0.6661,
+      "trust": 1.0,
+      "subscores": {
+        "title_career": 0.8684,
+        "skills": 0.6996,
+        "semantic": 0.0441,
+        "experience": 1.0,
+        "seniority": 1.0,
+        "behavioral": 0.5808
+      },
+      "matched_core_skills": [
+        "llm",
+        "mlops",
+        "python",
+        "pytorch",
+        "reinforcement learning",
+        "tensorflow"
+      ],
+      "matched_support_skills": [
+        "mlflow",
+        "vector database"
+      ],
+      "flags": [],
+      "profile": {
+        "current_title": "Data Scientist",
+        "years_of_experience": 4.3,
+        "headline": "Data Scientist | Data Science & ML enthusiast"
+      },
+      "reasoning": "Data Scientist, 4.3 yrs; core skills llm/mlops/python (avg 24 endorsements); strong ML career fit; recruiter response 0.79."
+    }
+  ]
+}

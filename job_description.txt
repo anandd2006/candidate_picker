@@ -1,0 +1,33 @@
+AI/ML Engineer
+
+We are hiring an AI/ML Engineer to design, build, and ship machine learning
+systems in production. You will own models end to end: framing the problem,
+building data and feature pipelines, training and evaluating models (classical
+ML and deep learning), and deploying them reliably at scale.
+
+What the role needs
+- Strong Python and solid machine learning / deep learning foundations.
+- Hands-on experience with modern frameworks: PyTorch or TensorFlow, and the
+  Hugging Face / transformers ecosystem.
+- Practical NLP, LLM, and generative-AI experience: fine-tuning, RAG,
+  transformers, embeddings, and vector databases.
+- Ability to take a model to production: model deployment, MLOps, containers,
+  monitoring, and cloud (AWS / GCP / Azure).
+- Comfort with the data stack that feeds models: SQL, Spark / Airflow pipelines,
+  and feature engineering.
+
+Nice to have
+- Distributed training, CUDA, ONNX, MLflow / Weights & Biases.
+- Research background or open-source contribution in ML.
+
+How we evaluate
+We value engineers who have genuinely built and shipped ML — not resumes that
+merely list the right keywords. Depth, real project ownership, endorsed and
+assessed skills, and evidence of impact matter far more than the length of a
+skills list. A long list of trendy AI terms on an unrelated career is a red
+flag, not a qualification.
+
+NOTE FOR PARTICIPANTS: This file is the single, swappable definition of the role
+the ranker scores against (the reproduce command takes no JD argument, so the JD
+must live in the repo). If the official job description differs, replace the text
+in this file — the pipeline re-reads it and re-derives keywords automatically.

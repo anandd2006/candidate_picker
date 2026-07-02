@@ -1,0 +1,28 @@
+.env
+__pycache__/
+*.pyc
+.venv/
+venv/
+.idea/
+.vscode/
+data/raw/*
+!data/raw/.gitkeep
+data/output/*
+!data/output/.gitkeep
+.cache/
+*.egg-info/
+
+# OS cruft
+.DS_Store
+Thumbs.db
+
+# Organizer-provided challenge materials & dataset (supplied at grading time,
+# not redistributed in this repo)
+[PUB] India_runs_data_and_ai_challenge/
+candidates.jsonl
+
+# Generated run artifacts (reproducible via `python rank.py`)
+submission.csv
+submission.xlsx
+submission.audit.json
+docs/redrob_deck.pptx
